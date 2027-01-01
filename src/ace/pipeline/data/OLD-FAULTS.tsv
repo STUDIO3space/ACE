@@ -1,0 +1,14 @@
+fault	first seen	called fixed	why it can come back	check that must exist
+skull or head top runs to a point, skull too high over the brain	Dec 30 12:56 and 1:56 PM	Dec 30 2:58 PM, by my look only	no check on the shape; scalp and skin never tested	head outline (skull cap, scalp, skin) against the reference profile in its own size, front and side
+muscle comes through the layer over it	Dec 28 (belly), Dec 31 morning (thighs, buttocks, back)	never; tear repair only	rulekit cross_tested skips enclosing pairs and skin has no_cross none, so a layer against what it covers is never tested	every covering layer outside what it covers, share outside per pair, also on the built page
+torn or folded muscles	Dec 31	Dec 31 8:50 AM	connection step	folds and ragged edges per muscle after every step
+vertebrae single, tilted, gaps	Dec 30 2:58 PM	Dec 30 evening	connection step	pair distances
+shoulders and knees apart	Dec 30	Dec 30 evening	connection step	joint gaps
+unscanned lower legs uneven	Dec 30 12:56 PM	Dec 30 1:00 PM	level 1	left and right hang
+parts missing from the original	Dec 30	Dec 31	joining	part count in = drawn + left out with a reason
+part of the other sex or outside its area	Dec 27 rule, Dec 31	open	no list given to the tracers	list gate
+breast seen as fat over a pressed muscle, glands drawn on top	Dec 31	partly	scan pose, draw order	chest cut picture and draw order test
+two tracers at once, run dies with its job, finished work redone	Dec 30 and 31	open	start code	start test
+breast missing, ducts float	2026-12-31 09:42	check: whole breast each side, back on pectoralis, inner parts inside	mri-breast-step-1231
+female standard is a male body	2026-12-31 09:47	check: real female skeleton, breast, no male-only part, not M scaled	mri-female-standard-1231
+reference not the closest person	2026-12-31 09:51	check: closest.py on, source sex and age per part, not own scans	mri-closest-for-all-1231

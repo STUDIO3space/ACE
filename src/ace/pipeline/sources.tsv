@@ -1,0 +1,4 @@
+step	takes	comes_from
+fit	surface points of the person	trace step: WORK/points.db
+fit	reference parts, families, contacts, enclosures	the untouched reference folder given to the run (--refs); never a fitted or closest-body copy
+fit	rules per part family	merge/data/rules.tsv

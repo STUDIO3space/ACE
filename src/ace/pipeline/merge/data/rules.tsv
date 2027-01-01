@@ -1,0 +1,162 @@
+# level	scope	key	value	check	reason. The code reads only this table. A rule stands at the highest level where it is true and is inherited: all, system, family, component. A component row needs a reason.
+all	*	placed_by	level1	placed	every part starts where level 1 put it (its own move), or where its anchors (key places) put it
+all	*	mirror	start_only	assumed_marked	left-right symmetry is only a quick start for what no scan shows; scanned points override it; a size from the other side is marked assumed
+all	*	fold	never	folds	the mesh of a part never folds: a part that folds is never shown as merged
+all	*	loops	no	crossing	a part may not loop back on itself, unless its family says loops yes (a bowel)
+all	*	connections	hold	connections	touching parts (reference: nearest surfaces under gap_tol mm) keep the reference gap through bend and finish
+all	*	gap_tol	3	connections	mm
+all	*	scanned	win	scanned	a scanned part stays within scanned_tol mm of the fit it had, whatever else pulls
+all	*	scanned_tol	1	scanned	mm
+all	*	linked	required	linked	every traced outline has its reference parts or is flagged before the merge starts
+all	*	bend	yes	shape	soft parts follow the hard ones and may bend
+all	*	crossing	none	crossing	no part crosses what its no_cross names, hard parts and soft parts alike
+all	*	no_cross	hard_soft	crossing	hard parts and soft parts do not cross each other (a part is only tested against touching neighbors; reference overlaps and enclosures are left out)
+all	*	cover	inside	crossing	a part the reference holds inside another stays inside it, whatever layer the other is (skin and sheets included): the layer over a thing does not let it through
+all	*	cross_depth	2	crossing	mm a surface point must lie inside a neighbor to count as crossing
+all	*	cross_tol	0.1	crossing	share of a part's surface that may lie deeper in a neighbor than in the reference
+all	*	loops_cross_tol	0.3	crossing	same, between parts that loop (bowel)
+all	*	shape_tol_cut	1.5	shape	mm, past a cut a hard part goes on as the reference shape
+all	*	shape_tol_scanned	4	shape	mm, inside the scanned stretch its own points may change its shape smoothly
+system	skeleton	bend	none	shape	a hard part moves, turns and takes one size as a whole; a connection moves a bone, it never bends it
+system	skeleton	order	1	placed	processing order: skeleton first from its own points (the frame), skin last; a later system yields to an earlier one
+system	joints	order	2	placed	processing order: skeleton first from its own points (the frame), skin last; a later system yields to an earlier one
+system	muscles	order	3	placed	processing order: skeleton first from its own points (the frame), skin last; a later system yields to an earlier one
+system	organs	order	4	placed	processing order: skeleton first from its own points (the frame), skin last; a later system yields to an earlier one
+system	vessels	order	5	placed	processing order: skeleton first from its own points (the frame), skin last; a later system yields to an earlier one
+system	nerves	order	5	placed	processing order: skeleton first from its own points (the frame), skin last; a later system yields to an earlier one
+system	lymph	order	6	placed	processing order: skeleton first from its own points (the frame), skin last; a later system yields to an earlier one
+system	skin	order	7	placed	processing order: skeleton first from its own points (the frame), skin last; a later system yields to an earlier one
+system	skin	no_cross	none	crossing	skin is a sheet around everything; it is not tested for crossing
+family	long bone	bend	none	shape	
+family	long bone	size	whole	shape	
+family	long bone	places	own+touching_hard	placed	
+family	flat bone	bend	none	shape	
+family	flat bone	size	whole	shape	
+family	flat bone	places	own+touching_hard	placed	
+family	skull vault and face	bend	none	shape	
+family	skull vault and face	size	whole	shape	
+family	skull vault and face	places	content+own	placed	
+family	vertebra	bend	none	shape	
+family	vertebra	size	whole	shape	
+family	vertebra	places	own+neighbors	placed	
+family	rib and sternum	bend	slightly	shape	
+family	rib and sternum	size	long_wide	shape	
+family	rib and sternum	places	touching_hard+own	placed	
+family	small bone of hand and foot	bend	none	shape	
+family	small bone of hand and foot	size	whole	shape	
+family	small bone of hand and foot	places	neighbors+touching_hard+own	placed	
+family	tooth	bend	none	shape	
+family	tooth	size	whole	shape	
+family	tooth	places	touching_hard	placed	
+family	disc	bend	slightly	shape	
+family	disc	size	keep_thick	shape	
+family	disc	places	touching_hard	placed	
+family	cartilage and meniscus	bend	slightly	shape	
+family	cartilage and meniscus	size	keep_thick	shape	
+family	cartilage and meniscus	places	touching_hard	placed	
+family	ligament and capsule	bend	yes	shape	
+family	ligament and capsule	size	keep_diam	shape	
+family	ligament and capsule	places	touching_hard	placed	
+family	bursa	bend	yes	shape	
+family	bursa	size	keep_thick	shape	
+family	bursa	places	touching	placed	
+family	belly	bend	yes	shape	
+family	belly	size	long_wide	shape	
+family	belly	places	touching_hard+own	placed	
+family	broad flat muscle	bend	yes	shape	
+family	broad flat muscle	size	long_wide	shape	
+family	broad flat muscle	places	touching_hard+own	placed	
+family	tendon	bend	slightly	shape	
+family	tendon	size	keep_diam	shape	
+family	tendon	places	touching	placed	
+family	fascia and retinaculum	bend	yes	shape	
+family	fascia and retinaculum	size	keep_thick	shape	
+family	fascia and retinaculum	places	covers+touching	placed	
+family	solid	bend	yes	shape	
+family	solid	size	whole	shape	
+family	solid	places	cavity+own	placed	
+family	hollow	bend	yes	shape	
+family	hollow	size	whole	shape	
+family	hollow	places	cavity+own	placed	
+family	paired air organ	bend	yes	shape	
+family	paired air organ	size	whole	shape	
+family	paired air organ	places	cavity+own	placed	
+family	gland	bend	yes	shape	
+family	gland	size	whole	shape	
+family	gland	places	touching+own	placed	
+family	tube	bend	yes	shape	
+family	tube	size	keep_diam	shape	
+family	tube	places	touching	placed	
+family	heart	bend	slightly	shape	
+family	heart	size	whole	shape	
+family	heart	places	cavity+own	placed	
+family	artery	bend	yes	shape	
+family	artery	size	keep_diam	shape	
+family	artery	places	touching	placed	
+family	vein	bend	yes	shape	
+family	vein	size	keep_diam	shape	
+family	vein	places	touching	placed	
+family	brain part	bend	slightly	shape	
+family	brain part	size	whole	shape	
+family	brain part	places	own+neighbors	placed	
+family	cord	bend	slightly	shape	
+family	cord	size	keep_diam	shape	
+family	cord	places	cavity+touching_hard	placed	
+family	nerve	bend	yes	shape	
+family	nerve	size	keep_diam	shape	
+family	nerve	places	touching	placed	
+family	eye and ear	bend	slightly	shape	
+family	eye and ear	size	whole	shape	
+family	eye and ear	places	cavity	placed	
+family	node	bend	yes	shape	
+family	node	size	whole	shape	
+family	node	places	touching	placed	
+family	spleen	bend	yes	shape	
+family	spleen	size	whole	shape	
+family	spleen	places	cavity+own	placed	
+family	skin	bend	yes	shape	
+family	skin	size	keep_thick	shape	
+family	skin	places	covers	placed	
+family	hollow	loops	yes	crossing	a bowel loops; its parts may lie against each other more than other parts (loops_cross_tol)
+family	skull vault and face	role	container	group	the one container group of the head: moves as one, takes place, size and direction from its content
+family	skull vault and face	group	head	group	
+family	skull vault and face	shape_tol_cut	3	shape	mm, the skull is bigger and its sutures give a little
+family	skull vault and face	shape_tol_scanned	3	shape	mm
+family	tooth	group	head	group	moves with the skull
+family	brain part	role	content	group	content: a whole tracing of it sizes and places the container
+family	brain part	group	head	group	
+component	incus_l	group	head	group	ear ossicle: moves with the skull (head group), not with a hand or foot
+component	incus_r	group	head	group	ear ossicle: moves with the skull (head group), not with a hand or foot
+component	malleus_l	group	head	group	ear ossicle: moves with the skull (head group), not with a hand or foot
+component	malleus_r	group	head	group	ear ossicle: moves with the skull (head group), not with a hand or foot
+component	stapes_l	group	head	group	ear ossicle: moves with the skull (head group), not with a hand or foot
+component	stapes_r	group	head	group	ear ossicle: moves with the skull (head group), not with a hand or foot
+all	*	hold_t	0.05	connections	what holds a bone where it is unless a connection asks, as a share of one connection (move). Saved spines of both people: 0.02 to 0.2 gave the same count of vertebra pairs off >3 mm within 1 pair, so not sensitive; the hold from its own points (stiff6) decides
+all	*	hold_r	0.5	connections	the same for a turn, at the part radius. Saved spines: 0.2 to 2 gave counts within 1 pair
+all	*	node_pull	0.004	connections	how strongly the contact nodes of a soft part pull to their mean move, share of one connection: it stretches and does not tear. Made-up muscle between two bones moving 15 mm apart: both contacts kept within 0.05 mm, middle moves 7.5 mm
+all	*	connect_rounds	1	connections	connections and push-out repeat at most this often (one round for now: the soft solve is slow), a round counts only when neither count gets worse. Saved spines: example person A vertebra pairs off >3 mm 2 of 24 after 3 rounds, 1 after 6; example person B 9 after 3, 7 after 6; more rounds did not help
+all	*	connect_slack	0.02	connections	a round may leave the counts up to this share worse and still count when one gets better (rounding of the counts)
+all	*	limit_boost	2	scanned	a measured part that leaves its points by more than scanned_tol after a solve gets this many times the hold and its neighbors are solved again around it
+all	*	limit_rounds	3	scanned	after this many boosts a part still over its limit is held at the most it may move (move and turn scaled, still rigid) and the others are solved again around it; 3 boosts is 8 times the hold; a boost of 4 overshot on the made-up chain (the part left 0.5 mm of 1 and the gaps stayed at 1.6 mm), 2 steps closer to the limit
+all	*	size_chain	smooth	shape	for EVERY part: a part with SOME or NONE points takes its size from the nearest measured parts it belongs with (same chain, else the nearest of its family, else of its system, else the region: its level 1 size), in the reference own proportion; a measured part takes the smooth size of its chain only where it stays within scanned_tol of its points. A family may say none, in its own row, with a reason
+all	*	size_chain_reach	2	shape	how many neighbors along the chain each side take part in the smooth size: the saved cervical and upper thoracic vertebrae of both people, scanned only in a short stretch, gave 0.5 to 0.7 unclipped (all stuck at the 0.85 clip), the lumbar and lower thoracic 0.85 to 0.98; the size is smoothed over 2 neighbors each side, weighted by what was measured
+all	*	points_near	8	scanned	a scan point belongs to ONE part when it lies within this many mm of that part and nearer to it than to any other part of its outline (single parts, not outlines of 22 bones). Saved bodies of both people: 8 mm gives every vertebra 800 to 6800 points; the bent guess is off by a few mm
+all	*	points_some	30	scanned	fewer points than this on a single part: NONE, skipped (no fit, no size, no shape from the scan); a size cannot be read from a handful of points
+all	*	points_enough	200	scanned	at least this many points on a single part before it may be called measured (enough); fewer: SOME. Saved neck of both people: 800 to 6800 per vertebra, so this does not decide there, the sides do
+all	*	sides_min	0.05	scanned	a side of a part (along one of its own axes, beyond 40 % of the half extent) counts as covered when it holds this share of the part points: below it a size is read from a stray few points. Saved neck, example person A: C4 (894 on one side, 31 on the other: 3 %) is one-sided, C3 axis 3 (721, 916) is both
+all	*	sides_enough	2	scanned	axes with BOTH sides covered needed to read a size (one axis only gives length in one direction and no direction of the width): fewer: SOME, place and direction only. A size that ends at the clip (0.85 / 1.15 of size_fit) was not measurable: SOME
+all	*	size_chain_far	40	shape	a part with no measured size of its own (NONE or SOME) takes the size of the measured parts of its chain up to this many steps away (the saved example person B has their neck and mid back with SOME points only: the measured lumbar parts are 15 steps off), the nearest weigh most (half per step): the reference own proportion from neck to low back, no taper. Made-up chain with no points at both ends: they keep the size of the measured middle
+all	*	bone_solver	ceres	connections	the bones (hard parts, a group as one set of 6 unknowns) are solved by Ceres; soft parts by connect.py around them. Test on the saved spines and shoulders of both people: Ceres held better (example person A pairs off >3 mm 13 vs 19 of 65, worst gap 8.6 vs 12.3 mm, bones closer to their points). linear = connect.py solve_connect for the bones. Needs pyceres in the python that runs the merge
+all	*	size_axes	own_directions	shape	SIZE DIRECTION BY DIRECTION (a run lost the own size): along each of a part's three own axes, a direction seen from BOTH sides keeps the part's own size; a direction with a side empty takes its size from the chain, family, system or region in the reference's proportion to the directions measured on the same part; the scanned end stays where the scan put it. A part with at least points_enough points is never replaced by the reference: SOME is only for parts under points_enough points. Saved states before sizing, both people: 102 and 116 parts were some, 2 and 12 after
+all	*	size_limit_lo	0.85	shape	lowest size of a direction that counts as measured, as a share of THIS person's overall size at level 1 (median level 1 size of all parts), not of the raw reference: a person 20 % larger keeps every measured size. Outside the limit a size is flagged, not used
+all	*	size_limit_hi	1.15	shape	highest size of a direction that counts as measured, same: share of this person's overall size
+all	*	link_area	family_inside	linked	a reference part of the same family with no outline of its own, inside the height and area of an outline of several parts and touching a part of it that carries link_area_density times the points per mm2 of the others, belongs to that outline (its points went to the neighbor and squeezed it: atlas and axis gave C3 6,518 points, C3 to C7 too small, 13 to 15 mm off). Every outline where it fires is listed in link-area.tsv
+all	*	link_area_density	1.5	linked	how many times the middle points per mm2 of surface the squeezed neighbor must carry
+all	*	link_area_reach	40	linked	mm: a part lies in the area of an outline when most of its level 1 surface is within this distance of the points and its middle within this distance of the height of the points. Saved example person A: the atlas is 27 mm from the nearest points
+system	muscles	link_area	off	linked	soft outlines (a muscle group, vessels, a cord, an organ) hold nested parts that are not in the traced outline: the points are not taken from the neighbor for them. Listed, not applied: the first list of both people had 31 muscle, cord and vein parts that fired, each one a part inside the group, not a missing one
+system	organs	link_area	off	linked	same as muscles
+system	vessels	link_area	off	linked	same as muscles
+system	nerves	link_area	off	linked	same as muscles
+system	lymph	link_area	off	linked	same as muscles
+system	joints	link_area	off	linked	same as muscles: the nucleus of a disc lies inside the disc, it is not a missing neighbor
+system	skin	link_area	off	linked	same as muscles

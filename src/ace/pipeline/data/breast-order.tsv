@@ -1,0 +1,8 @@
+# breast draw order, deepest first: tier<TAB>regex on the lower-case part name. Front axis: axis<TAB>index<TAB>sign of "toward the front" (a larger value along index*sign is nearer the front).
+axis	1	-1
+0	pectoralis_major
+1	mammary_lobes
+2	lactiferous_ducts
+3	lactiferous_sinuses
+4	areola_[lr]$
+5	nipple

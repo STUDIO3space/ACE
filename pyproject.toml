@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ace-anatomy"
+version = "0.1.0"
+authors = [{name = "Jamie Moshe Straz, AIA"}]
+description = "ACE, Anatomical Comparison Environment: look at your own MRI in 3D and compare it with public reference data. Runs on your own computer."
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy", "nibabel", "scikit-image", "pydicom", "playwright"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+pdf = ["pypdf"]
+pipeline = ["trimesh", "DracoPy", "shapely", "rtree", "networkx", "scipy", "scikit-image", "nibabel", "pydicom", "pillow", "matplotlib", "psutil",
+            "SimpleITK", "fast_simplification", "openpyxl", "pyamg",
+            "embreex; sys_platform != 'darwin' or python_version < '3.14'"]
+merge = ["pyceres"]
+
+[project.scripts]
+ace = "ace.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ace = ["sources/*.json", "data/*.json", "pipeline/data/*.json", "guardboot/*.py"]
+"ace.pipeline.merge" = ["data/*.tsv", "data/*.blk"]
+"ace.pipeline.trace" = ["*.json"]
+"ace.pipeline" = ["sources.tsv", "norms.tsv"]
+"ace.page" = ["shared/data/*", "code/*", "code/*/*", "code/*/*/*"]

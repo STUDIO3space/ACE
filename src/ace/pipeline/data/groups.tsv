@@ -1,0 +1,15 @@
+# group	regex on the lowercase part name (first row that matches wins; a part is in ONE group, so a group moves in ONE motion); side comes from the name's _l/_r/_left/_right end. Data, not code. Rows are listed inside out.
+breast	(first|second|third|fourth|fifth|sixth)_rib_[lr]$|costal_cartilage_of_(first|second|third|fourth|fifth|sixth)_rib
+breast	serratus_anterior
+breast	pectoralis_minor
+breast	pectoralis_major
+breast	subclavius
+breast	(pectoral|clavipectoral|breast|mammary)_fascia
+breast	suspensory_ligament_of_(breast|mammary)|cooper|retinacula_cutis_of_breast
+breast	(breast|mammary)_(fat|adipose)|fat_of_breast
+breast	mammary_lobes|lobes_of_breast
+breast	lactiferous|mammary_duct
+breast	nipple|areola
+breast	^(breast|mammary)_skin|skin_of_breast
+breast	(internal_thoracic|lateral_thoracic|thoraco-acromial|pectoral_branches)
+breast	(medial_pectoral|lateral_pectoral|long_thoracic|subclavian)_nerve

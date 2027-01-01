@@ -1,0 +1,2487 @@
+[
+ {
+  "name": "vertebra_C1",
+  "title": "Atlas, the first neck bone",
+  "what_it_is": "A ring-shaped bone with no solid body in the middle. It sits right under the skull.",
+  "what_it_does": "It holds up the skull and lets you nod your head yes.",
+  "connects_to": [
+   "vertebra_C2"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_C2",
+  "title": "Axis, the second neck bone",
+  "what_it_is": "A neck bone with a peg-like tooth, called the dens, that points upward from its body.",
+  "what_it_does": "The dens fits inside the ring of the first neck bone, so your head can turn left and right.",
+  "connects_to": [
+   "vertebra_C1",
+   "vertebra_C3"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_C3",
+  "title": "Neck bone 3",
+  "what_it_is": "One of the stacked bones of the neck. It is small compared with the bones lower down the spine.",
+  "what_it_does": "It supports the head and protects the spinal cord, while letting the neck bend and twist.",
+  "connects_to": [
+   "vertebra_C2",
+   "vertebra_C4"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_C4",
+  "title": "Neck bone 4",
+  "what_it_is": "One of the stacked bones of the neck. It is small compared with the bones lower down the spine.",
+  "what_it_does": "It supports the head and protects the spinal cord, while letting the neck bend and twist.",
+  "connects_to": [
+   "vertebra_C3",
+   "vertebra_C5"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_C5",
+  "title": "Neck bone 5",
+  "what_it_is": "One of the stacked bones of the neck. It is small compared with the bones lower down the spine.",
+  "what_it_does": "It supports the head and protects the spinal cord, while letting the neck bend and twist.",
+  "connects_to": [
+   "vertebra_C4",
+   "vertebra_C6"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_C6",
+  "title": "Neck bone 6",
+  "what_it_is": "One of the stacked bones of the neck. It is small compared with the bones lower down the spine.",
+  "what_it_does": "It supports the head and protects the spinal cord, while letting the neck bend and twist.",
+  "connects_to": [
+   "vertebra_C5",
+   "vertebra_C7"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_C7",
+  "title": "Seventh neck bone",
+  "what_it_is": "The last neck bone. Its spinous process, the bump at the back, is longer than the ones above it.",
+  "what_it_does": "You can often feel its bump at the base of your neck. It links the neck to the upper back.",
+  "connects_to": [
+   "vertebra_C6",
+   "vertebra_T1"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_T1",
+  "title": "Upper back bone 1",
+  "what_it_is": "One of twelve chest-level spine bones. It is bigger than the neck bones and has small flat spots where a rib joins.",
+  "what_it_does": "It anchors a pair of ribs, which helps form the rib cage that shields the heart and lungs.",
+  "connects_to": [
+   "vertebra_C7",
+   "vertebra_T2"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_T2",
+  "title": "Upper back bone 2",
+  "what_it_is": "One of twelve chest-level spine bones. It is bigger than the neck bones and has small flat spots where a rib joins.",
+  "what_it_does": "It anchors a pair of ribs, which helps form the rib cage that shields the heart and lungs.",
+  "connects_to": [
+   "vertebra_T1",
+   "vertebra_T3"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_T3",
+  "title": "Upper back bone 3",
+  "what_it_is": "One of twelve chest-level spine bones. It is bigger than the neck bones and has small flat spots where a rib joins.",
+  "what_it_does": "It anchors a pair of ribs, which helps form the rib cage that shields the heart and lungs.",
+  "connects_to": [
+   "vertebra_T2",
+   "vertebra_T4"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_T4",
+  "title": "Upper back bone 4",
+  "what_it_is": "One of twelve chest-level spine bones. It is bigger than the neck bones and has small flat spots where a rib joins.",
+  "what_it_does": "It anchors a pair of ribs, which helps form the rib cage that shields the heart and lungs.",
+  "connects_to": [
+   "vertebra_T3",
+   "vertebra_T5"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_T5",
+  "title": "Upper back bone 5",
+  "what_it_is": "One of twelve chest-level spine bones. It is bigger than the neck bones and has small flat spots where a rib joins.",
+  "what_it_does": "It anchors a pair of ribs, which helps form the rib cage that shields the heart and lungs.",
+  "connects_to": [
+   "vertebra_T4",
+   "vertebra_T6"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_T6",
+  "title": "Upper back bone 6",
+  "what_it_is": "One of twelve chest-level spine bones. It is bigger than the neck bones and has small flat spots where a rib joins.",
+  "what_it_does": "It anchors a pair of ribs, which helps form the rib cage that shields the heart and lungs.",
+  "connects_to": [
+   "vertebra_T5",
+   "vertebra_T7"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_T7",
+  "title": "Upper back bone 7",
+  "what_it_is": "One of twelve chest-level spine bones. It is bigger than the neck bones and has small flat spots where a rib joins.",
+  "what_it_does": "It anchors a pair of ribs, which helps form the rib cage that shields the heart and lungs.",
+  "connects_to": [
+   "vertebra_T6",
+   "vertebra_T8"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_T8",
+  "title": "Upper back bone 8",
+  "what_it_is": "One of twelve chest-level spine bones. It is bigger than the neck bones and has small flat spots where a rib joins.",
+  "what_it_does": "It anchors a pair of ribs, which helps form the rib cage that shields the heart and lungs.",
+  "connects_to": [
+   "vertebra_T7",
+   "vertebra_T9"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_T9",
+  "title": "Upper back bone 9",
+  "what_it_is": "One of twelve chest-level spine bones. It is bigger than the neck bones and has small flat spots where a rib joins.",
+  "what_it_does": "It anchors a pair of ribs, which helps form the rib cage that shields the heart and lungs.",
+  "connects_to": [
+   "vertebra_T8",
+   "vertebra_T10"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_T10",
+  "title": "Upper back bone 10",
+  "what_it_is": "One of twelve chest-level spine bones. It is bigger than the neck bones and has small flat spots where a rib joins.",
+  "what_it_does": "It anchors a pair of ribs, which helps form the rib cage that shields the heart and lungs.",
+  "connects_to": [
+   "vertebra_T9",
+   "vertebra_T11"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_T11",
+  "title": "Upper back bone 11",
+  "what_it_is": "One of twelve chest-level spine bones. It is bigger than the neck bones and has small flat spots where a rib joins.",
+  "what_it_does": "It anchors a pair of ribs, which helps form the rib cage that shields the heart and lungs.",
+  "connects_to": [
+   "vertebra_T10",
+   "vertebra_T12"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_T12",
+  "title": "Upper back bone 12",
+  "what_it_is": "One of twelve chest-level spine bones. It is bigger than the neck bones and has small flat spots where a rib joins.",
+  "what_it_does": "It anchors a pair of ribs, which helps form the rib cage that shields the heart and lungs.",
+  "connects_to": [
+   "vertebra_T11",
+   "vertebra_L1"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_L1",
+  "title": "Lower back bone 1",
+  "what_it_is": "One of five lower back spine bones. These are the biggest and thickest bones of the spine.",
+  "what_it_does": "They carry much of the body's weight and let the lower back bend.",
+  "connects_to": [
+   "vertebra_T12",
+   "vertebra_L2"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_L2",
+  "title": "Lower back bone 2",
+  "what_it_is": "One of five lower back spine bones. These are the biggest and thickest bones of the spine.",
+  "what_it_does": "They carry much of the body's weight and let the lower back bend.",
+  "connects_to": [
+   "vertebra_L1",
+   "vertebra_L3"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_L3",
+  "title": "Lower back bone 3",
+  "what_it_is": "One of five lower back spine bones. These are the biggest and thickest bones of the spine.",
+  "what_it_does": "They carry much of the body's weight and let the lower back bend.",
+  "connects_to": [
+   "vertebra_L2",
+   "vertebra_L4"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_L4",
+  "title": "Lower back bone 4",
+  "what_it_is": "One of five lower back spine bones. These are the biggest and thickest bones of the spine.",
+  "what_it_does": "They carry much of the body's weight and let the lower back bend.",
+  "connects_to": [
+   "vertebra_L3",
+   "vertebra_L5"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebra_L5",
+  "title": "Lower back bone 5",
+  "what_it_is": "One of five lower back spine bones. These are the biggest and thickest bones of the spine.",
+  "what_it_does": "They carry much of the body's weight and let the lower back bend. It is the lowest, and it sits on top of the sacrum.",
+  "connects_to": [
+   "vertebra_L4",
+   "sacrum"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "sacrum",
+  "title": "Sacrum",
+  "what_it_is": "A triangle-shaped bone made of five spine bones that grow together. It sits at the bottom of the spine between the hip bones.",
+  "what_it_does": "It passes the body's weight from the spine to the pelvis. It joins each hip bone at a sacroiliac joint.",
+  "connects_to": [
+   "vertebra_L5",
+   "hip_left",
+   "hip_right",
+   "disc_L5_S"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_C2_C3",
+  "title": "Disc between C2 and C3",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the neck; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_C2",
+   "vertebra_C3"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_C3_C4",
+  "title": "Disc between C3 and C4",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the neck; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_C3",
+   "vertebra_C4"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_C4_C5",
+  "title": "Disc between C4 and C5",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the neck; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_C4",
+   "vertebra_C5"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_C5_C6",
+  "title": "Disc between C5 and C6",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the neck; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_C5",
+   "vertebra_C6"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_C6_C7",
+  "title": "Disc between C6 and C7",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the neck; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_C6",
+   "vertebra_C7"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_C7_T1",
+  "title": "Disc between C7 and T1",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the base of the neck; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_C7",
+   "vertebra_T1"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_T1_T2",
+  "title": "Disc between T1 and T2",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the upper back; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_T1",
+   "vertebra_T2"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_T2_T3",
+  "title": "Disc between T2 and T3",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the upper back; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_T2",
+   "vertebra_T3"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_T3_T4",
+  "title": "Disc between T3 and T4",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the upper back; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_T3",
+   "vertebra_T4"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_T4_T5",
+  "title": "Disc between T4 and T5",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the upper back; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_T4",
+   "vertebra_T5"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_T5_T6",
+  "title": "Disc between T5 and T6",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the upper back; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_T5",
+   "vertebra_T6"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_T6_T7",
+  "title": "Disc between T6 and T7",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the upper back; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_T6",
+   "vertebra_T7"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_T7_T8",
+  "title": "Disc between T7 and T8",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the upper back; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_T7",
+   "vertebra_T8"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_T8_T9",
+  "title": "Disc between T8 and T9",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the upper back; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_T8",
+   "vertebra_T9"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_T9_T10",
+  "title": "Disc between T9 and T10",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the upper back; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_T9",
+   "vertebra_T10"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_T10_T11",
+  "title": "Disc between T10 and T11",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the upper back; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_T10",
+   "vertebra_T11"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_T11_T12",
+  "title": "Disc between T11 and T12",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the upper back; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_T11",
+   "vertebra_T12"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_T12_L1",
+  "title": "Disc between T12 and L1",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the where the upper back meets the lower back; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_T12",
+   "vertebra_L1"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_L1_L2",
+  "title": "Disc between L1 and L2",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the lower back; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_L1",
+   "vertebra_L2"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_L2_L3",
+  "title": "Disc between L2 and L3",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the lower back; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_L2",
+   "vertebra_L3"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_L3_L4",
+  "title": "Disc between L3 and L4",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the lower back; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_L3",
+   "vertebra_L4"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_L4_L5",
+  "title": "Disc between L4 and L5",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the lower back; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_L4",
+   "vertebra_L5"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "disc_L5_S",
+  "title": "Disc between L5 and the sacrum",
+  "what_it_is": "A tough, cushion-like pad between two spine bones. It has a firm outer ring and a soft, watery center.",
+  "what_it_does": "It cushions the bones and lets the spine bend. This disc is in the lower back; discs are thinner in the neck and thicker in the lower back.",
+  "connects_to": [
+   "vertebra_L5",
+   "sacrum"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": true,
+  "note": "Facts checked against the OpenStax page listed in sources. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "spinal_cord",
+  "title": "Spinal cord",
+  "what_it_is": "A thick bundle of nerves that runs down the back inside the spine.",
+  "what_it_does": "It carries messages between the brain and the rest of the body.",
+  "connects_to": [
+   "spinal_canal",
+   "brain"
+  ],
+  "system": "nervous",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 13.1 The Spinal Cord",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-1-the-spinal-cord",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "spinal_canal",
+  "title": "Spinal canal",
+  "what_it_is": "The tunnel formed by the stacked spine bones. It runs from the neck to the lower back.",
+  "what_it_does": "It surrounds and protects the spinal cord.",
+  "connects_to": [
+   "spinal_cord",
+   "vertebra_C1"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "The vertebral canal is expected on the cited page but this pass did not confirm the wording; needs review. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "spleen",
+  "title": "Spleen",
+  "what_it_is": "A soft, fist-sized organ on the upper left side of the belly, tucked under the ribs.",
+  "what_it_does": "It filters old blood cells out of the blood and helps the body's defense against germs.",
+  "connects_to": [
+   "stomach",
+   "kidney_left"
+  ],
+  "system": "lymphatic",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 22.1 Anatomy of the Lymphatic and Immune Systems",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-anatomy-of-the-lymphatic-and-immune-systems",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "kidney_right",
+  "title": "Kidney (right side)",
+  "what_it_is": "A bean-shaped organ at the back of the belly, on this side of the spine.",
+  "what_it_does": "It cleans the blood and makes urine. It also helps balance water and salts in the body.",
+  "connects_to": [
+   "adrenal_gland_right",
+   "aorta",
+   "inferior_vena_cava"
+  ],
+  "system": "urinary",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 25.2 Gross Anatomy of the Kidney",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-the-kidney",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "kidney_left",
+  "title": "Kidney (left side)",
+  "what_it_is": "A bean-shaped organ at the back of the belly, on this side of the spine.",
+  "what_it_does": "It cleans the blood and makes urine. It also helps balance water and salts in the body.",
+  "connects_to": [
+   "adrenal_gland_left",
+   "aorta",
+   "inferior_vena_cava"
+  ],
+  "system": "urinary",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 25.2 Gross Anatomy of the Kidney",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-the-kidney",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "gallbladder",
+  "title": "Gallbladder",
+  "what_it_is": "A small pear-shaped pouch tucked under the liver.",
+  "what_it_does": "It stores bile made by the liver and releases it to help digest fats.",
+  "connects_to": [
+   "liver",
+   "duodenum"
+  ],
+  "system": "digestive",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 23.3 Accessory Organs in Digestion",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "liver",
+  "title": "Liver",
+  "what_it_is": "The largest organ inside the body, on the upper right side of the belly.",
+  "what_it_does": "It makes bile, stores energy, and processes what you eat and drink. It also cleans the blood.",
+  "connects_to": [
+   "gallbladder",
+   "portal_vein_and_splenic_vein",
+   "inferior_vena_cava",
+   "stomach"
+  ],
+  "system": "digestive",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 23.3 Accessory Organs in Digestion",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "stomach",
+  "title": "Stomach",
+  "what_it_is": "A stretchy, J-shaped bag on the upper left of the belly.",
+  "what_it_does": "It holds food and mixes it with acid and enzymes so it starts to break down.",
+  "connects_to": [
+   "esophagus",
+   "duodenum",
+   "spleen",
+   "liver",
+   "pancreas"
+  ],
+  "system": "digestive",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 23.3 Accessory Organs in Digestion (stomach chapter not located; unverified)",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "pancreas",
+  "title": "Pancreas",
+  "what_it_is": "A long, flat gland behind the stomach.",
+  "what_it_does": "It makes juices that digest food and hormones, such as insulin, that control blood sugar.",
+  "connects_to": [
+   "duodenum",
+   "stomach",
+   "spleen"
+  ],
+  "system": "digestive",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 23.3 Accessory Organs in Digestion",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "adrenal_gland_right",
+  "title": "Adrenal gland (right side)",
+  "what_it_is": "A small gland that sits on top of each kidney.",
+  "what_it_does": "It makes hormones that help the body handle stress and control salt and water balance.",
+  "connects_to": [
+   "kidney_right"
+  ],
+  "system": "endocrine",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 17.5 The Adrenal Glands",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-adrenal-glands",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "adrenal_gland_left",
+  "title": "Adrenal gland (left side)",
+  "what_it_is": "A small gland that sits on top of each kidney.",
+  "what_it_does": "It makes hormones that help the body handle stress and control salt and water balance.",
+  "connects_to": [
+   "kidney_left"
+  ],
+  "system": "endocrine",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 17.5 The Adrenal Glands",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-adrenal-glands",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "lung_left",
+  "title": "Lung (left side)",
+  "what_it_is": "A soft, spongy organ in the chest. There is on this side of the heart.",
+  "what_it_does": "It brings in oxygen from the air and lets carbon dioxide leave the blood.",
+  "connects_to": [
+   "heart",
+   "esophagus"
+  ],
+  "system": "respiratory",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 22.3 The Lungs",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-lungs",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "lung_right",
+  "title": "Lung (right side)",
+  "what_it_is": "A soft, spongy organ in the chest. There is on this side of the heart.",
+  "what_it_does": "It brings in oxygen from the air and lets carbon dioxide leave the blood.",
+  "connects_to": [
+   "heart",
+   "esophagus"
+  ],
+  "system": "respiratory",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 22.3 The Lungs",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-lungs",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "esophagus",
+  "title": "Esophagus",
+  "what_it_is": "A muscular tube that runs from the throat down through the chest to the stomach.",
+  "what_it_does": "It squeezes food and drink down toward the stomach.",
+  "connects_to": [
+   "stomach",
+   "aorta"
+  ],
+  "system": "digestive",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 23.1 Overview of the Digestive System",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "small_bowel",
+  "title": "Small bowel",
+  "what_it_is": "A long, coiled tube in the belly between the stomach and the large bowel.",
+  "what_it_does": "It finishes breaking down food and takes in most of the nutrients.",
+  "connects_to": [
+   "duodenum",
+   "colon"
+  ],
+  "system": "digestive",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 23.1 Overview of the Digestive System",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "duodenum",
+  "title": "Duodenum",
+  "what_it_is": "The first part of the small bowel. It curves around the head of the pancreas.",
+  "what_it_does": "It receives food from the stomach and bile and pancreatic juice for digestion.",
+  "connects_to": [
+   "stomach",
+   "pancreas",
+   "gallbladder",
+   "small_bowel"
+  ],
+  "system": "digestive",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 23.1 Overview of the Digestive System",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "colon",
+  "title": "Colon",
+  "what_it_is": "The large bowel, a wide tube that frames the belly.",
+  "what_it_does": "It takes water out of what is left of your food and forms stool.",
+  "connects_to": [
+   "small_bowel"
+  ],
+  "system": "digestive",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 23.1 Overview of the Digestive System",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "urinary_bladder",
+  "title": "Urinary bladder",
+  "what_it_is": "A stretchy sac low in the pelvis.",
+  "what_it_does": "It stores urine until you are ready to go to the toilet.",
+  "connects_to": [
+   "kidney_left",
+   "kidney_right",
+   "prostate"
+  ],
+  "system": "urinary",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 25.1 Physical Anatomy of the Urinary System",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-1-physical-anatomy-of-the-kidney",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "prostate",
+  "title": "Prostate",
+  "what_it_is": "A small gland about the size of a walnut found in male bodies, just under the bladder.",
+  "what_it_does": "It makes part of the fluid in semen.",
+  "connects_to": [
+   "urinary_bladder"
+  ],
+  "system": "reproductive",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 27.1 Male Reproductive System",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-male-reproductive-system",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "vertebrae",
+  "title": "Vertebrae (all together)",
+  "what_it_is": "The whole stack of spine bones shown as one shape.",
+  "what_it_does": "Together they hold the body upright and protect the spinal cord.",
+  "connects_to": [
+   "sacrum",
+   "intervertebral_discs",
+   "spinal_cord"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "intervertebral_discs",
+  "title": "Intervertebral discs (all together)",
+  "what_it_is": "All the cushion pads between the spine bones, shown as one shape.",
+  "what_it_does": "They absorb shocks and let the spine bend.",
+  "connects_to": [
+   "vertebrae",
+   "sacrum"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 7.3 The Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "heart",
+  "title": "Heart",
+  "what_it_is": "A fist-sized muscle in the middle of the chest.",
+  "what_it_does": "It pumps blood around the body.",
+  "connects_to": [
+   "aorta",
+   "inferior_vena_cava",
+   "lung_left",
+   "lung_right"
+  ],
+  "system": "cardiovascular",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 19.1 Heart Anatomy",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "aorta",
+  "title": "Aorta",
+  "what_it_is": "The body's biggest artery. It leaves the heart and runs down the chest and belly.",
+  "what_it_does": "It carries blood full of oxygen from the heart out to the body.",
+  "connects_to": [
+   "heart",
+   "iliac_artery_left",
+   "iliac_artery_right"
+  ],
+  "system": "cardiovascular",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 20.5 Circulatory Pathways",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "inferior_vena_cava",
+  "title": "Inferior vena cava",
+  "what_it_is": "A large vein that runs up the belly beside the spine.",
+  "what_it_does": "It brings blood from the legs and belly back to the heart.",
+  "connects_to": [
+   "heart",
+   "iliac_vena_left",
+   "iliac_vena_right",
+   "liver"
+  ],
+  "system": "cardiovascular",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 20.5 Circulatory Pathways",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "portal_vein_and_splenic_vein",
+  "title": "Portal and splenic veins",
+  "what_it_is": "Veins that carry blood from the spleen and the gut to the liver.",
+  "what_it_does": "They bring nutrient-rich blood to the liver to be processed.",
+  "connects_to": [
+   "liver",
+   "spleen"
+  ],
+  "system": "cardiovascular",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 20.5 Circulatory Pathways",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "iliac_artery_left",
+  "title": "Iliac artery (left side)",
+  "what_it_is": "A large artery in the pelvis. It is one of two branches that split from the aorta.",
+  "what_it_does": "It carries blood to the pelvis and leg.",
+  "connects_to": [
+   "aorta",
+   "femur_left"
+  ],
+  "system": "cardiovascular",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 20.5 Circulatory Pathways",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "iliac_artery_right",
+  "title": "Iliac artery (right side)",
+  "what_it_is": "A large artery in the pelvis. It is one of two branches that split from the aorta.",
+  "what_it_does": "It carries blood to the pelvis and leg.",
+  "connects_to": [
+   "aorta",
+   "femur_right"
+  ],
+  "system": "cardiovascular",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 20.5 Circulatory Pathways",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "iliac_vena_left",
+  "title": "Iliac vein (left side)",
+  "what_it_is": "A large vein in the pelvis that collects blood from the leg.",
+  "what_it_does": "It carries blood from the leg and pelvis up toward the heart.",
+  "connects_to": [
+   "inferior_vena_cava",
+   "femur_left"
+  ],
+  "system": "cardiovascular",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 20.5 Circulatory Pathways",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "iliac_vena_right",
+  "title": "Iliac vein (right side)",
+  "what_it_is": "A large vein in the pelvis that collects blood from the leg.",
+  "what_it_does": "It carries blood from the leg and pelvis up toward the heart.",
+  "connects_to": [
+   "inferior_vena_cava",
+   "femur_right"
+  ],
+  "system": "cardiovascular",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 20.5 Circulatory Pathways",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "humerus_left",
+  "title": "Humerus (upper arm bone) (left side)",
+  "what_it_is": "The long bone of the upper arm, from shoulder to elbow.",
+  "what_it_does": "It lets the arm swing and gives the arm muscles something to pull on.",
+  "connects_to": [
+   "scapula_left"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 8.4 Bones of the Upper Limb",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-upper-limb",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "humerus_right",
+  "title": "Humerus (upper arm bone) (right side)",
+  "what_it_is": "The long bone of the upper arm, from shoulder to elbow.",
+  "what_it_does": "It lets the arm swing and gives the arm muscles something to pull on.",
+  "connects_to": [
+   "scapula_right"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 8.4 Bones of the Upper Limb",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-4-bones-of-the-upper-limb",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "scapula_left",
+  "title": "Scapula (shoulder blade) (left side)",
+  "what_it_is": "A flat, triangle-shaped bone on the upper back.",
+  "what_it_does": "It forms the back of the shoulder joint and anchors many shoulder muscles.",
+  "connects_to": [
+   "humerus_left",
+   "clavicula_left"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 8.1 The Pectoral Girdle",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "scapula_right",
+  "title": "Scapula (shoulder blade) (right side)",
+  "what_it_is": "A flat, triangle-shaped bone on the upper back.",
+  "what_it_does": "It forms the back of the shoulder joint and anchors many shoulder muscles.",
+  "connects_to": [
+   "humerus_right",
+   "clavicula_right"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 8.1 The Pectoral Girdle",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "clavicula_left",
+  "title": "Clavicle (collarbone) (left side)",
+  "what_it_is": "A slim, slightly curved bone at the front of the shoulder.",
+  "what_it_does": "It holds the shoulder out to the side so the arm can move freely.",
+  "connects_to": [
+   "scapula_left"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 8.1 The Pectoral Girdle",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "clavicula_right",
+  "title": "Clavicle (collarbone) (right side)",
+  "what_it_is": "A slim, slightly curved bone at the front of the shoulder.",
+  "what_it_does": "It holds the shoulder out to the side so the arm can move freely.",
+  "connects_to": [
+   "scapula_right"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 8.1 The Pectoral Girdle",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "femur_left",
+  "title": "Femur (thigh bone) (left side)",
+  "what_it_is": "The long thigh bone. It is the longest, strongest bone in the body.",
+  "what_it_does": "It carries body weight and links the hip to the knee.",
+  "connects_to": [
+   "hip_left"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 8.3 Bones of the Lower Limb",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-bones-of-the-lower-limb",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "femur_right",
+  "title": "Femur (thigh bone) (right side)",
+  "what_it_is": "The long thigh bone. It is the longest, strongest bone in the body.",
+  "what_it_does": "It carries body weight and links the hip to the knee.",
+  "connects_to": [
+   "hip_right"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 8.3 Bones of the Lower Limb",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-3-bones-of-the-lower-limb",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "hip_left",
+  "title": "Hip bone (left side)",
+  "what_it_is": "A large, wing-shaped bone of the pelvis.",
+  "what_it_does": "It holds the thigh bone in its socket and supports the weight of the upper body.",
+  "connects_to": [
+   "femur_left",
+   "sacrum"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 8.2 The Pelvic Girdle and Pelvis",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-pelvic-girdle",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "hip_right",
+  "title": "Hip bone (right side)",
+  "what_it_is": "A large, wing-shaped bone of the pelvis.",
+  "what_it_does": "It holds the thigh bone in its socket and supports the weight of the upper body.",
+  "connects_to": [
+   "femur_right",
+   "sacrum"
+  ],
+  "system": "skeletal",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 8.2 The Pelvic Girdle and Pelvis",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-pelvic-girdle",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "gluteus_maximus_left",
+  "title": "Gluteus maximus (left side)",
+  "what_it_is": "The largest buttock muscle.",
+  "what_it_does": "It pushes the thigh backward, helping you stand up, climb stairs, and run.",
+  "connects_to": [
+   "hip_left",
+   "femur_left"
+  ],
+  "system": "muscular",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 11.6 Muscles of the Lower Limb",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-muscles-of-the-lower-limb",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "gluteus_maximus_right",
+  "title": "Gluteus maximus (right side)",
+  "what_it_is": "The largest buttock muscle.",
+  "what_it_does": "It pushes the thigh backward, helping you stand up, climb stairs, and run.",
+  "connects_to": [
+   "hip_right",
+   "femur_right"
+  ],
+  "system": "muscular",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 11.6 Muscles of the Lower Limb",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-muscles-of-the-lower-limb",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "gluteus_medius_left",
+  "title": "Gluteus medius (left side)",
+  "what_it_is": "A fan-shaped muscle on the outer side of the hip.",
+  "what_it_does": "It lifts the leg out to the side and keeps the pelvis level when you walk.",
+  "connects_to": [
+   "hip_left",
+   "femur_left"
+  ],
+  "system": "muscular",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 11.6 Muscles of the Lower Limb",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-muscles-of-the-lower-limb",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "gluteus_medius_right",
+  "title": "Gluteus medius (right side)",
+  "what_it_is": "A fan-shaped muscle on the outer side of the hip.",
+  "what_it_does": "It lifts the leg out to the side and keeps the pelvis level when you walk.",
+  "connects_to": [
+   "hip_right",
+   "femur_right"
+  ],
+  "system": "muscular",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 11.6 Muscles of the Lower Limb",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-muscles-of-the-lower-limb",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "gluteus_minimus_left",
+  "title": "Gluteus minimus (left side)",
+  "what_it_is": "The smallest buttock muscle. It lies under the gluteus medius.",
+  "what_it_does": "It helps lift the leg out to the side and turn the thigh inward.",
+  "connects_to": [
+   "hip_left",
+   "femur_left"
+  ],
+  "system": "muscular",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 11.6 Muscles of the Lower Limb",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-muscles-of-the-lower-limb",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "gluteus_minimus_right",
+  "title": "Gluteus minimus (right side)",
+  "what_it_is": "The smallest buttock muscle. It lies under the gluteus medius.",
+  "what_it_does": "It helps lift the leg out to the side and turn the thigh inward.",
+  "connects_to": [
+   "hip_right",
+   "femur_right"
+  ],
+  "system": "muscular",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 11.6 Muscles of the Lower Limb",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-muscles-of-the-lower-limb",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "autochthon_left",
+  "title": "Deep back muscles (erector spinae) (left side)",
+  "what_it_is": "The long muscles that run along both sides of the spine.",
+  "what_it_does": "They keep the spine upright and let you bend backward and sideways.",
+  "connects_to": [
+   "vertebrae",
+   "sacrum"
+  ],
+  "system": "muscular",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 11.5 Axial Muscles of the Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-axial-muscles-of-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "autochthon_right",
+  "title": "Deep back muscles (erector spinae) (right side)",
+  "what_it_is": "The long muscles that run along both sides of the spine.",
+  "what_it_does": "They keep the spine upright and let you bend backward and sideways.",
+  "connects_to": [
+   "vertebrae",
+   "sacrum"
+  ],
+  "system": "muscular",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 11.5 Axial Muscles of the Vertebral Column",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-axial-muscles-of-the-vertebral-column",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "iliopsoas_left",
+  "title": "Iliopsoas (hip flexor) (left side)",
+  "what_it_is": "A deep muscle pair that runs from the lower spine and pelvis to the thigh.",
+  "what_it_does": "It lifts the thigh toward the belly, as when you march or climb.",
+  "connects_to": [
+   "hip_left",
+   "femur_left",
+   "vertebra_L1"
+  ],
+  "system": "muscular",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 11.6 Muscles of the Lower Limb",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-muscles-of-the-lower-limb",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "iliopsoas_right",
+  "title": "Iliopsoas (hip flexor) (right side)",
+  "what_it_is": "A deep muscle pair that runs from the lower spine and pelvis to the thigh.",
+  "what_it_does": "It lifts the thigh toward the belly, as when you march or climb.",
+  "connects_to": [
+   "hip_right",
+   "femur_right",
+   "vertebra_L1"
+  ],
+  "system": "muscular",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 11.6 Muscles of the Lower Limb",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-6-muscles-of-the-lower-limb",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "brain",
+  "title": "Brain",
+  "what_it_is": "The soft organ inside the skull.",
+  "what_it_does": "It controls thought, feeling, movement, and the body's automatic jobs.",
+  "connects_to": [
+   "spinal_cord"
+  ],
+  "system": "nervous",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 13.1 The Spinal Cord (brain chapter not located; unverified)",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-1-the-spinal-cord",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ },
+ {
+  "name": "muscle group",
+  "title": "Muscle group",
+  "what_it_is": "A group of muscles that work together, shown as one colored shape.",
+  "what_it_does": "Muscles pull on bones to move the body and hold it steady.",
+  "connects_to": [
+   "vertebrae",
+   "hip_left",
+   "hip_right"
+  ],
+  "system": "muscular",
+  "standard_id": {
+   "FMA": null,
+   "TA2": null
+  },
+  "sources": [
+   {
+    "title": "OpenStax Anatomy and Physiology 2e: 10.1 Overview of Muscle Tissues",
+    "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-1-overview-of-muscle-tissues",
+    "license": "CC BY-NC-SA 4.0 (as stated on the page footer; not CC BY 4.0)",
+    "read": "2026-12-26"
+   }
+  ],
+  "checked": false,
+  "note": "Template for the many generic MuscleMap names, which are not listed one by one. Not checked against a source in this pass; written from general knowledge and still needs review against the cited chapter. Standard ids (FMA, TA2) not confirmed from an official source in this pass, so left null."
+ }
+]

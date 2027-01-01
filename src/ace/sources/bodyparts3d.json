@@ -1,0 +1,10 @@
+{
+  "id": "bodyparts3d",
+  "title": "BodyParts3D (reference 3D body parts, DBCLS Japan)",
+  "kind": "link",
+  "license": "CC BY 4.0 per the DBCLS licence page named in docs/STANDARDS.md (a quick read of the archive page also showed 'CC BY'; the exact version is NOT CONFIRMED by a second read)",
+  "landing": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html",
+  "citation": "Mitsuhashi N et al. BodyParts3D: 3D structure database for anatomical concepts. Nucleic Acids Res 2009.",
+  "notes": ["Link only in v0.1: the reference side of the page uses your own parts scaled to the reference numbers until a mesh atlas is added.",
+            "Not downloaded or bundled: the user's program fetches it from the source when this source is turned on."]
+}

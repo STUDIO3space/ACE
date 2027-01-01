@@ -1,0 +1,21 @@
+# key	value	reason  (the numbers of src/ace/gate.py; the gate reads only this table)
+cover_share	0.9	a pair counts as covered when the reference holds this share of the covered part inside the cover
+cover_depth	2	mm a point must lie outside the cover to count (same as rules.tsv cross_depth)
+cover_tol	0.1	share of the covered part that may lie outside beyond the reference (same as rules.tsv cross_tol)
+head_share	0.13	the head zone is the top of the reference height
+head_d1	8	mm below the top: the outline width is read here
+head_d2	16	mm below the top
+head_d3	32	mm below the top
+head_width_min	0.6	outline width at those depths, body / reference; a pointed top is thinner
+head_top_extra	12	mm the top may stand above the reference top
+head_gap_extra	10	mm a layer's top may stand above what it covers, beyond the reference gap
+torn_edge_ratio	4	an edge longer than this many times its reference length is torn
+torn_ragged_max	0.02	share of torn edges a part may have
+torn_turned_max	0.02	share of triangles turned against the reference a part may have
+chain_dist	0.2	vertebra pair distance may differ from the reference by this share
+chain_tilt	15	degrees a vertebra pair may be tilted beyond the reference
+joint_ref_gap	3	mm: bone pairs touching in the reference (gap_tol)
+joint_extra	3	mm a touching pair may open beyond its reference gap (gap_tol)
+hang_share	0.4	left and right are compared in the lower share of the body
+hang_mm	15	mm left and right may differ in height beyond the reference
+area_margin	0.05	share of the body box a part centre may lie outside it

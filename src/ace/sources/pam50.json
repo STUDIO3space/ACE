@@ -1,0 +1,9 @@
+{
+  "id": "pam50",
+  "title": "PAM50 spinal cord template (cord shape in a common space, from Spinal Cord Toolbox)",
+  "kind": "link",
+  "license": "NOT CONFIRMED: the PAM50 repository has no LICENSE file; Spinal Cord Toolbox itself is LGPL-3.0. Ask the maintainers before bundling anything.",
+  "landing": "https://github.com/spinalcordtoolbox/PAM50",
+  "citation": "De Leener B et al. PAM50: Unbiased multimodal template of the brainstem and spinal cord aligned with the ICBM152 space. NeuroImage 2018. https://pubmed.ncbi.nlm.nih.gov/29061527/",
+  "notes": ["Link only in v0.1: ACE does not download it yet. Planned: cord measures per vertebral level in PAM50 space."]
+}

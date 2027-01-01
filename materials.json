@@ -1,0 +1,1364 @@
+{
+ "format": "ace-materials/1",
+ "read_on": "2026-12-31",
+ "note": "Read at the official pages on this date. Nothing here is stored in the package: ACE fetches it from the official place to your own computer.",
+ "items": [
+  {
+   "id": "bodyparts3d",
+   "name": "BodyParts3D 4.0, anatomical body reference",
+   "kind": "body model",
+   "default": true,
+   "folder": "bodyparts3d",
+   "used_for": "The anatomical body reference: about 1,700 named parts (bones, muscles, organs, vessels, nerves), built on your computer into the shapes the viewer shows.",
+   "official_page": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html",
+   "license": "CC BY 4.0",
+   "license_url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+   "credit": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+   "access": {
+    "needs_account": false
+   },
+   "checksum_note": "the source publishes none: the sha256 below is that of the copy read on 2026-12-31 (sizes matched). If the source changes the file ACE refuses it as a mismatch and tells you.",
+   "files": [
+    {
+     "name": "isa_BP3D_4.0_obj_99.zip",
+     "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip",
+     "bytes": 142717267,
+     "sha256": "ac7d9ab0b3d75b4c75445f0f39e3782f309bbb321d2191f449773107ae504793"
+    },
+    {
+     "name": "isa_element_parts.txt",
+     "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_element_parts.txt",
+     "bytes": 1142159,
+     "sha256": "a3de74423f943b0d724ae8f59b3a817f87c423a544f8db98113b1980817cbeaf"
+    },
+    {
+     "name": "isa_parts_list_e.txt",
+     "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_parts_list_e.txt",
+     "bytes": 128086,
+     "sha256": "ab7796deedd49205e77f3609a1cb8c53e2bbee14ecb5c9a6ca05227469780513"
+    }
+   ],
+   "size_bytes": 143987512,
+   "checksum": "per file below (sha256 of the copy read 2026-12-31)"
+  },
+  {
+   "id": "spine-generic-single",
+   "name": "Spine Generic, one volunteer on many scanners (two T2w neck MRIs)",
+   "kind": "public scan",
+   "default": true,
+   "folder": "spine-generic-single",
+   "used_for": "A small public neck MRI to run ACE on (sub-douglas), and a second scan of the same person (sub-glen) to test comparing two scans.",
+   "official_page": "https://github.com/spine-generic/data-single-subject",
+   "license": "CC BY 4.0 (the LICENSE file). Its dataset_description.json says CC0; treat as CC BY 4.0 and cite.",
+   "license_url": "https://github.com/spine-generic/data-single-subject/blob/master/LICENSE",
+   "credit": "Cohen-Adad J et al. Open-access quantitative MRI data of the spinal cord and reproducibility across participants, sites and manufacturers. Scientific Data 8, 219 (2021).",
+   "access": {
+    "needs_account": false
+   },
+   "note": "The official way is git + git-annex (see the page). The same files are served over plain HTTPS from the project's public annex remote, named by the sha256 in the annex key, which is the checksum below.",
+   "files": [
+    {
+     "name": "sub-douglas_T2w.nii.gz",
+     "url": "https://object-arbutus.alliancecan.ca/4f21233170e74c7d8653d790029d4ce2:def-jcohen-data-single-subject/SHA256E-s7194841--2480dff8f36533a702782135b652c6a40d5e68741350d8470eb0742ad4830dc4.nii.gz",
+     "bytes": 7194841,
+     "sha256": "2480dff8f36533a702782135b652c6a40d5e68741350d8470eb0742ad4830dc4"
+    },
+    {
+     "name": "sub-glen_T2w.nii.gz",
+     "url": "https://object-arbutus.alliancecan.ca/4f21233170e74c7d8653d790029d4ce2:def-jcohen-data-single-subject/SHA256E-s6895680--810e0f2a06343670b9d9e3c978efdf3fd6733ff7690db8891dd6159b5f5f05d1.nii.gz",
+     "bytes": 6895680,
+     "sha256": "810e0f2a06343670b9d9e3c978efdf3fd6733ff7690db8891dd6159b5f5f05d1"
+    }
+   ],
+   "size_bytes": 14090521,
+   "checksum": "per file below"
+  },
+  {
+   "id": "valosek-cord-norms",
+   "name": "Healthy spinal cord measures (Valosek et al.), in PAM50 space",
+   "kind": "reference data",
+   "default": true,
+   "folder": "valosek-cord-norms",
+   "used_for": "Normal ranges of the spinal cord (area and diameters by level) to compare a scan against.",
+   "official_page": "https://zenodo.org/records/10002180",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "credit": "Valosek J, Bedard S, Kerkovsky M, Rohan T, Cohen-Adad J. Zenodo 10.5281/zenodo.10002180 (2023).",
+   "access": {
+    "needs_account": false
+   },
+   "files": [
+    {
+     "name": "Dataset_10.55458_NeuroLibre_00017_5694fa.zip",
+     "url": "https://zenodo.org/api/records/10002180/files/Dataset_10.55458_NeuroLibre_00017_5694fa.zip/content",
+     "bytes": 5035781,
+     "md5": "baafa3160adc7df6778cd9d5f3ea1e3f"
+    }
+   ],
+   "size_bytes": 5035781,
+   "checksum": "per file below"
+  },
+  {
+   "id": "spine-generic-results",
+   "name": "Spine Generic single-subject results (cord area by site)",
+   "kind": "reference data",
+   "default": false,
+   "folder": "spine-generic-results",
+   "used_for": "The scan-to-scan spread of cord area for one person on 19 scanners; ACE's compare step fetches this itself (src/ace/sources/spine-generic-single.json).",
+   "official_page": "https://github.com/spine-generic/data-single-subject/releases",
+   "license": "CC BY 4.0 (LICENSE file; dataset_description.json says CC0)",
+   "license_url": "https://github.com/spine-generic/data-single-subject/blob/master/LICENSE",
+   "credit": "Cohen-Adad J et al., Scientific Data 8, 219 (2021).",
+   "access": {
+    "needs_account": false
+   },
+   "checksum_note": "none published by the source: ACE keeps the sha256 of your first copy in materials-lock.json",
+   "files": [
+    {
+     "name": "spine_generic_single_20200914.zip",
+     "url": "https://github.com/spine-generic/data-single-subject/releases/download/r20200914/spine_generic_single_20200914.zip",
+     "bytes": 39898343
+    }
+   ],
+   "size_bytes": 39898343,
+   "checksum": "none published by the source: ACE keeps the sha256 of your first copy in materials-lock.json"
+  },
+  {
+   "id": "spine-generic-multi",
+   "name": "Spine Generic, many volunteers",
+   "kind": "public scan",
+   "default": false,
+   "folder": "spine-generic-multi",
+   "used_for": "Healthy neck/spine MRIs of many people, for norms (large).",
+   "official_page": "https://github.com/spine-generic/data-multi-subject",
+   "license": "CC BY 4.0 (LICENSE file; dataset_description.json says CC0)",
+   "license_url": "https://github.com/spine-generic/data-multi-subject/blob/master/LICENSE",
+   "credit": "Cohen-Adad J et al., Scientific Data 8, 219 (2021); dataset DOI 10.5281/zenodo.4299140.",
+   "size_note": "about 26 GB (the project's own README; not measured)",
+   "access": {
+    "needs_account": false,
+    "what_to_do": "Not fetched by ACE (too large, and the source distributes it with git-annex). Install git and git-annex, then: git clone https://github.com/spine-generic/data-multi-subject; cd data-multi-subject; git annex init; git annex get sub-XXX  (pick the people you want)."
+   },
+   "files": [],
+   "size_bytes": null,
+   "checksum": "not applicable"
+  },
+  {
+   "id": "pam50",
+   "name": "PAM50 spinal cord template",
+   "kind": "template",
+   "default": false,
+   "folder": "pam50",
+   "used_for": "The common space the cord norms are in.",
+   "official_page": "https://github.com/spinalcordtoolbox/PAM50",
+   "license": "NOT STATED by the source (no LICENSE file in the repository). Spinal Cord Toolbox itself is LGPL-3.0. Use it only for your own education until the owners say.",
+   "license_url": "https://github.com/spinalcordtoolbox/PAM50",
+   "credit": "De Leener B et al. PAM50: Unbiased multimodal template of the brainstem and spinal cord aligned with the ICBM152 space. NeuroImage 165 (2018).",
+   "access": {
+    "needs_account": false
+   },
+   "files": [
+    {
+     "name": "PAM50-r20250730.zip",
+     "url": "https://github.com/spinalcordtoolbox/PAM50/releases/download/r20250730/PAM50-r20250730.zip",
+     "bytes": 103754281,
+     "sha256": "8347c7a240a54e7c44ecd9cc43ef7c3c650784757bf9ed8c8bb2f8587dfc8846"
+    }
+   ],
+   "size_bytes": 103754281,
+   "checksum": "per file below"
+  },
+  {
+   "id": "healthy-example-people",
+   "name": "Two healthy volunteers, 28 years old, a man and a woman: whole-body and brain MRI (Hinge et al. 2026)",
+   "kind": "public scan",
+   "default": false,
+   "folder": "healthy-example-people",
+   "used_for": "The example people: man = sub-000, woman = sub-037. Head, neck and body to mid thigh (DIXON water and in-phase) and the brain (MPRAGE). Never try to find out who they are.",
+   "official_page": "https://huggingface.co/datasets/DEPICT-RH/Multimodal-HC",
+   "license": "CC BY 4.0 (the paper and the dataset card)",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "Hinge et al., Scientific Data 13, 1817 (2026), doi 10.1038/s41597-026-08157-4. CC BY 4.0.",
+   "access": {
+    "needs_account": false
+   },
+   "files": [
+    {
+     "name": "sub-000_ses-vida_task-breathhold_acq-DIXONbodyIN_T1w.nii.gz",
+     "url": "https://huggingface.co/datasets/DEPICT-RH/Multimodal-HC/resolve/90ca3767f21b7abb4e7c061add4d382ee94920bd/train/sub-000/ses-vida/anat/sub-000_ses-vida_task-breathhold_acq-DIXONbodyIN_T1w.nii.gz",
+     "bytes": 27546191,
+     "sha256": "f5db43e2a55aeb9d66c87d653f57c3cc16f2b20abe22b10b63b16aa7c9bce58c"
+    },
+    {
+     "name": "sub-000_ses-vida_task-breathhold_acq-DIXONbodyW_T1w.nii.gz",
+     "url": "https://huggingface.co/datasets/DEPICT-RH/Multimodal-HC/resolve/90ca3767f21b7abb4e7c061add4d382ee94920bd/train/sub-000/ses-vida/anat/sub-000_ses-vida_task-breathhold_acq-DIXONbodyW_T1w.nii.gz",
+     "bytes": 24528030,
+     "sha256": "b4f9a4a2616ae3119c8dce897e4e40ef6951688337d73bf1f40ecae923e62b85"
+    },
+    {
+     "name": "sub-000_ses-vida_task-rest_acq-MPRAGE_T1w.nii.gz",
+     "url": "https://huggingface.co/datasets/DEPICT-RH/Multimodal-HC/resolve/90ca3767f21b7abb4e7c061add4d382ee94920bd/train/sub-000/ses-vida/anat/sub-000_ses-vida_task-rest_acq-MPRAGE_T1w.nii.gz",
+     "bytes": 41632947,
+     "sha256": "0ff8608ec9864497ed51c931c94c2784b67473a9c190ca65e1468e4fedad2c4a"
+    },
+    {
+     "name": "sub-037_ses-vida_task-breathhold_acq-DIXONbodyIN_T1w.nii.gz",
+     "url": "https://huggingface.co/datasets/DEPICT-RH/Multimodal-HC/resolve/90ca3767f21b7abb4e7c061add4d382ee94920bd/test/sub-037/ses-vida/anat/sub-037_ses-vida_task-breathhold_acq-DIXONbodyIN_T1w.nii.gz",
+     "bytes": 24938093,
+     "sha256": "e93dad0c9415ada481452c14e0e5947eaaf61ca7f5feb0833b0094293aa9966d"
+    },
+    {
+     "name": "sub-037_ses-vida_task-breathhold_acq-DIXONbodyW_T1w.nii.gz",
+     "url": "https://huggingface.co/datasets/DEPICT-RH/Multimodal-HC/resolve/90ca3767f21b7abb4e7c061add4d382ee94920bd/test/sub-037/ses-vida/anat/sub-037_ses-vida_task-breathhold_acq-DIXONbodyW_T1w.nii.gz",
+     "bytes": 21638731,
+     "sha256": "93b03b0a7336d5b9dcb05457b618295f9984fe744500e1261e951e3c8e8f8709"
+    },
+    {
+     "name": "sub-037_ses-vida_task-rest_acq-MPRAGE_T1w.nii.gz",
+     "url": "https://huggingface.co/datasets/DEPICT-RH/Multimodal-HC/resolve/90ca3767f21b7abb4e7c061add4d382ee94920bd/test/sub-037/ses-vida/anat/sub-037_ses-vida_task-rest_acq-MPRAGE_T1w.nii.gz",
+     "bytes": 38873173,
+     "sha256": "03ed0601f10e88ad1b56b8242aa7f7c116b32ef78582937672cdc855f23b2379"
+    }
+   ],
+   "size_bytes": 179157165,
+   "checksum": "per file below"
+  },
+  {
+   "id": "totalsegmentator-ct-small",
+   "name": "TotalSegmentator CT dataset, small subset 2.0.1",
+   "kind": "public scan",
+   "default": false,
+   "folder": "totalsegmentator-ct-small",
+   "used_for": "About 100 CT scans with outlines of 104 structures, for testing placing and outlining.",
+   "official_page": "https://zenodo.org/records/10047263",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "Wasserthal J et al. TotalSegmentator: Robust Segmentation of 104 Anatomic Structures in CT Images. Radiology: Artificial Intelligence, 2023 (10.1148/ryai.230024).",
+   "access": {
+    "needs_account": false
+   },
+   "files": [
+    {
+     "name": "Totalsegmentator_dataset_small_v201.zip",
+     "url": "https://zenodo.org/api/records/10047263/files/Totalsegmentator_dataset_small_v201.zip/content",
+     "bytes": 3244617817,
+     "md5": "6b5524af4b15e6ba06ef2d700c0c73e0"
+    }
+   ],
+   "size_bytes": 3244617817,
+   "checksum": "per file below"
+  },
+  {
+   "id": "totalsegmentator-mri",
+   "name": "TotalSegmentator MRI dataset, version 3.0.0",
+   "kind": "public scan",
+   "default": false,
+   "folder": "totalsegmentator-mri",
+   "used_for": "MRI scans with outlines, for testing. Take version 3.0.0 only: versions 1.0.0 and 2.0.0 are CC BY-NC-SA 2.0 (non-commercial).",
+   "official_page": "https://zenodo.org/records/22688334",
+   "license": "CC BY 4.0 (version 3.0.0 only)",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "Akinci D'Antonoli T et al. TotalSegmentator MRI: Robust Sequence-independent Segmentation of Multiple Anatomic Structures in MRI. Radiology 2025 (10.1148/radiol.241613).",
+   "access": {
+    "needs_account": false
+   },
+   "files": [
+    {
+     "name": "TotalsegmentatorMRI_dataset_v300.zip",
+     "url": "https://zenodo.org/api/records/22688334/files/TotalsegmentatorMRI_dataset_v300.zip/content",
+     "bytes": 15201570846,
+     "md5": "33622489fbea62de33410031fd7cbf61"
+    }
+   ],
+   "size_bytes": 15201570846,
+   "checksum": "per file below"
+  },
+  {
+   "id": "hra-male",
+   "name": "Human Reference Atlas 3D reference body, male (HuBMAP), v1.10",
+   "kind": "body model",
+   "default": false,
+   "folder": "hra",
+   "used_for": "Reference parts that BodyParts3D lacks (for example the cord segments). Not used by the reference build yet.",
+   "official_page": "https://humanatlas.io/3d-reference-library",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "Browne K, Schlehlein H. 3D Reference Organ Set for Male, v1.10. 2026. https://doi.org/10.48539/HBM833.WZWN.425 (use the citation on the object's own page).",
+   "access": {
+    "needs_account": false
+   },
+   "checksum_note": "none published by the source: ACE keeps the sha256 of your first copy in materials-lock.json",
+   "files": [
+    {
+     "name": "3d-vh-m-united.glb",
+     "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/united-male/v1.10/assets/3d-vh-m-united.glb",
+     "bytes": 241633636
+    }
+   ],
+   "size_bytes": 241633636,
+   "checksum": "none published by the source: ACE keeps the sha256 of your first copy in materials-lock.json"
+  },
+  {
+   "id": "hra-female",
+   "name": "Human Reference Atlas 3D reference body, female (HuBMAP), v1.10",
+   "kind": "body model",
+   "default": false,
+   "folder": "hra",
+   "used_for": "The female pelvic organs and breasts in the female anatomical body reference (ace materials build reference).",
+   "official_page": "https://humanatlas.io/3d-reference-library",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "HuBMAP Human Reference Atlas, 3D Reference Organ Set for Female, v1.10 (use the citation on the object's own page).",
+   "access": {
+    "needs_account": false
+   },
+   "checksum_note": "the source publishes none: the sha256 below is that of the copy read on 2026-12-31 (sizes matched). If the source changes the file ACE refuses it as a mismatch and tells you.",
+   "files": [
+    {
+     "name": "3d-vh-f-united.glb",
+     "url": "https://cdn.humanatlas.io/digital-objects/ref-organ/united-female/v1.10/assets/3d-vh-f-united.glb",
+     "bytes": 374505632,
+     "sha256": "95f0c3d2f918582608692ca1139e8bdb18c147a16470e9ee9af8b276bd77c422"
+    }
+   ],
+   "size_bytes": 374505632,
+   "checksum": "per file below (sha256 of the copy read 2026-12-31)"
+  },
+  {
+   "id": "z-anatomy",
+   "name": "Z-Anatomy (labelled Blender atlas built on BodyParts3D)",
+   "kind": "body model",
+   "default": false,
+   "folder": "z-anatomy",
+   "used_for": "The anatomical body reference the pipeline places on your scanned bones, built on your own computer (ace materials build reference). Not part of the package: its license is share-alike, and non-commercial for anything shared from 2027.",
+   "official_page": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+   "license": "CC BY-SA 4.0 before 2027, CC BY-NC-SA 4.0 for material shared from 2027 on; inner ear (CC BY-NC-SA) and kidney (CC BY-NC) are non-commercial already; share-alike also reaches an app that embeds the model.",
+   "license_url": "https://raw.githubusercontent.com/Z-Anatomy/Models-of-human-anatomy/master/License.txt",
+   "credit": "Z-Anatomy, CC BY-SA 4.0 (Kousaku Okubo, Gauthier Kervyn), built on BodyParts3D, © The Database Center for Life Science, CC BY 4.0.",
+   "access": {
+    "needs_account": false
+   },
+   "checksum_note": "the source publishes none: the sha256 below is that of the copy read on 2026-12-31 (sizes matched). If the source changes the file ACE refuses it as a mismatch and tells you.",
+   "files": [
+    {
+     "name": "Z-Anatomy.zip",
+     "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy/raw/master/Z-Anatomy.zip",
+     "bytes": 86734957,
+     "sha256": "e029688545627bd0214b269e1063143abb580aad72b2c2445d6d8a9a0d9da736"
+    }
+   ],
+   "size_bytes": 86734957,
+   "checksum": "per file below (sha256 of the copy read 2026-12-31)"
+  },
+  {
+   "id": "bonehub-female",
+   "name": "BoneHub Visible Human female skeleton, 143 single-bone meshes (STL)",
+   "kind": "body model",
+   "default": false,
+   "folder": "bonehub-female",
+   "used_for": "Published bone shapes of one woman (Visible Human female, CT), the bones of the woman model. Fetched as 143 files.",
+   "official_page": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "BoneHub, Visible Human 3D models (Andreassen et al. 2023, arXiv 2503.08373, doi 10.57967/hf/10464), CC BY 4.0. Folder CT/Mesh/02_Female, commit 9cdfccfc74a4.",
+   "access": {
+    "needs_account": false
+   },
+   "checksum_note": "sha256 of every file as published by the host (git LFS)",
+   "files": [
+    {
+     "name": "FOOT_LEFT__CALCANEUS_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/CALCANEUS_LEFT.stl",
+     "bytes": 2437884,
+     "sha256": "d8f4e87cacbe730d6781276ac5764cd98bbc2bab417aec8afdf117088dff29f0"
+    },
+    {
+     "name": "FOOT_LEFT__CUBOID_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/CUBOID_LEFT.stl",
+     "bytes": 676284,
+     "sha256": "1bee132ccad71702e67f1aa3f2ced7072f213ebfc07caf37673618f95abad588"
+    },
+    {
+     "name": "FOOT_LEFT__INTERMEDIATE_CUNEIFORM_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/INTERMEDIATE_CUNEIFORM_LEFT.stl",
+     "bytes": 335684,
+     "sha256": "0dc72aef34712e6c03baf4bd65ca6ffdf7336b6ee2eedc777c7ada9ae16ac03b"
+    },
+    {
+     "name": "FOOT_LEFT__LATERAL_CUNEIFORM_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/LATERAL_CUNEIFORM_LEFT.stl",
+     "bytes": 376484,
+     "sha256": "dbe2a54045901d29e0ee80c4dda6dbbf6723333ed45272301978a228afa3cc36"
+    },
+    {
+     "name": "FOOT_LEFT__MEDIAL_CUNEIFORM_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/MEDIAL_CUNEIFORM_LEFT.stl",
+     "bytes": 563884,
+     "sha256": "ac6d1f74c563d444add24641c8b9f891d5d108db8053162c6f51e59ed2695b6b"
+    },
+    {
+     "name": "FOOT_LEFT__METATARSAL_1_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/METATARSAL_1_LEFT.stl",
+     "bytes": 1011484,
+     "sha256": "b96c941ca94248d4dba7296594e6b123884600d594bc64ac86371024c491390f"
+    },
+    {
+     "name": "FOOT_LEFT__METATARSAL_2_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/METATARSAL_2_LEFT.stl",
+     "bytes": 683084,
+     "sha256": "473f809aceadba23b20038843e80a499c7fedd5f7c50d3bb64fa27408a52f581"
+    },
+    {
+     "name": "FOOT_LEFT__METATARSAL_3_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/METATARSAL_3_LEFT.stl",
+     "bytes": 623484,
+     "sha256": "936aaef4b99b208a18c04c30790beb6bd2d216b6da01ad043c94521c520978df"
+    },
+    {
+     "name": "FOOT_LEFT__METATARSAL_4_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/METATARSAL_4_LEFT.stl",
+     "bytes": 592084,
+     "sha256": "a2c3081a98002bdbf9809c3dbaa191c698099da4c87a18bfa50a2a2e8ba1f127"
+    },
+    {
+     "name": "FOOT_LEFT__METATARSAL_5_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/METATARSAL_5_LEFT.stl",
+     "bytes": 628884,
+     "sha256": "cbd729841b33f86aa5cb21387d3d86b90927b2878343643352143789fe81b73f"
+    },
+    {
+     "name": "FOOT_LEFT__NAVICULAR_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/NAVICULAR_LEFT.stl",
+     "bytes": 649484,
+     "sha256": "1e545c541717bc8f171660e592a2ceca8f5db7c1a03127d82fc729002486cec3"
+    },
+    {
+     "name": "FOOT_LEFT__PHALANGE_FOOT_1_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/PHALANGE_FOOT_1_LEFT.stl",
+     "bytes": 777284,
+     "sha256": "d7a2cef3b66bd76fd439baa3147207cf984ef049f3bbc9499e9493c3329f0e1c"
+    },
+    {
+     "name": "FOOT_LEFT__PHALANGE_FOOT_2_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/PHALANGE_FOOT_2_LEFT.stl",
+     "bytes": 372284,
+     "sha256": "4b13f5c0b28477b90fbcce9c82081a2ab48af887f3555ac64123b35cd194bbc5"
+    },
+    {
+     "name": "FOOT_LEFT__PHALANGE_FOOT_3_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/PHALANGE_FOOT_3_LEFT.stl",
+     "bytes": 297284,
+     "sha256": "596760092ae9942320e44e202c553e72a757145fce6e978b3e7719356d267103"
+    },
+    {
+     "name": "FOOT_LEFT__PHALANGE_FOOT_4_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/PHALANGE_FOOT_4_LEFT.stl",
+     "bytes": 261284,
+     "sha256": "0401e0822104e30b30e88fb3a58137aed896a2290c2829ef6cb7ae8de9f94780"
+    },
+    {
+     "name": "FOOT_LEFT__PHALANGE_FOOT_5_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/PHALANGE_FOOT_5_LEFT.stl",
+     "bytes": 266884,
+     "sha256": "5657f1058836081739352d974eb1b59291b3d1a2413e349d594c66e665a7888c"
+    },
+    {
+     "name": "FOOT_LEFT__TALUS_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_LEFT/TALUS_LEFT.stl",
+     "bytes": 1568684,
+     "sha256": "071a39d23b0f06f9c833f1cdcf1e04b0017fc27984e97fc286e4fb21ea11f517"
+    },
+    {
+     "name": "FOOT_RIGHT__CALCANEUS_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/CALCANEUS_RIGHT.stl",
+     "bytes": 2492884,
+     "sha256": "5025e56aaf95725eddd0457c7fbddcaf2e2838ae2000824f2a53ba23f5cc134f"
+    },
+    {
+     "name": "FOOT_RIGHT__CUBOID_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/CUBOID_RIGHT.stl",
+     "bytes": 677684,
+     "sha256": "244e2360c98bfb0a804878385c27cb69f31886861e59a54f9df88c65dd868ffb"
+    },
+    {
+     "name": "FOOT_RIGHT__INTERMEDIATE_CUNEIFORM_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/INTERMEDIATE_CUNEIFORM_RIGHT.stl",
+     "bytes": 310484,
+     "sha256": "32a58c4e8937e2313f82c410e0a3e3092793888cc9f007a4b5a7e10507e16a3e"
+    },
+    {
+     "name": "FOOT_RIGHT__LATERAL_CUNEIFORM_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/LATERAL_CUNEIFORM_RIGHT.stl",
+     "bytes": 379884,
+     "sha256": "ccec497d41628a41169b23dbaf11a1ae21bb17c7bbcecdf251da136be03723bb"
+    },
+    {
+     "name": "FOOT_RIGHT__MEDIAL_CUNEIFORM_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/MEDIAL_CUNEIFORM_RIGHT.stl",
+     "bytes": 569684,
+     "sha256": "6ed390259f9f344b4cca5e73a94c10bd6c6aaf98a274adb891804ea875c1e480"
+    },
+    {
+     "name": "FOOT_RIGHT__METATARSAL_1_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/METATARSAL_1_RIGHT.stl",
+     "bytes": 1092084,
+     "sha256": "98fe8fe69c819c43e3b544032ffd5f453aabdca283e4c567c27f17c64aed64d4"
+    },
+    {
+     "name": "FOOT_RIGHT__METATARSAL_2_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/METATARSAL_2_RIGHT.stl",
+     "bytes": 656484,
+     "sha256": "8bd7597bee4c77ce3faf9c87f1018767c5c01b4050c4a50ab7df65ed979c950f"
+    },
+    {
+     "name": "FOOT_RIGHT__METATARSAL_3_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/METATARSAL_3_RIGHT.stl",
+     "bytes": 627284,
+     "sha256": "c2bdc99bd9368ce73ea3bff17b3882c7047eed6829927f6fc2b2f09aa034382e"
+    },
+    {
+     "name": "FOOT_RIGHT__METATARSAL_4_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/METATARSAL_4_RIGHT.stl",
+     "bytes": 587684,
+     "sha256": "8b11986294bb5cd4aaeba49b690692e6107b744c461e6cf3f337594e270be3d1"
+    },
+    {
+     "name": "FOOT_RIGHT__METATARSAL_5_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/METATARSAL_5_RIGHT.stl",
+     "bytes": 615484,
+     "sha256": "9f34d485f232dded318a9527276237d90c053f40691be797134223ecf6caeb45"
+    },
+    {
+     "name": "FOOT_RIGHT__NAVICULAR_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/NAVICULAR_RIGHT.stl",
+     "bytes": 619484,
+     "sha256": "194986d734d0ba88de86d926c5e3431d564bfce3d35db5bdc2ee44c27d841e75"
+    },
+    {
+     "name": "FOOT_RIGHT__PHALANGE_FOOT_1_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/PHALANGE_FOOT_1_RIGHT.stl",
+     "bytes": 722684,
+     "sha256": "2155ff663f284dbb96b813c90f8ec8fac5e234bc6a23d9522baa3c805e5319e2"
+    },
+    {
+     "name": "FOOT_RIGHT__PHALANGE_FOOT_2_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/PHALANGE_FOOT_2_RIGHT.stl",
+     "bytes": 352884,
+     "sha256": "7c1cf42661e43c839a0e91ebc925ae100730121ce891a08efa95f5e00a5de992"
+    },
+    {
+     "name": "FOOT_RIGHT__PHALANGE_FOOT_3_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/PHALANGE_FOOT_3_RIGHT.stl",
+     "bytes": 327484,
+     "sha256": "08baaa749b1af4321e888041bbcb3b648f522e958a7a4a90259672ce7fed178d"
+    },
+    {
+     "name": "FOOT_RIGHT__PHALANGE_FOOT_4_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/PHALANGE_FOOT_4_RIGHT.stl",
+     "bytes": 286684,
+     "sha256": "9102816cb3ca6b25b2d567ea31b893510c9b9ed8f729ae0417798d03300fbb6f"
+    },
+    {
+     "name": "FOOT_RIGHT__PHALANGE_FOOT_5_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/PHALANGE_FOOT_5_RIGHT.stl",
+     "bytes": 248484,
+     "sha256": "d97a1340f3f6a8db106dae2653c69a237fdea206eed49d4e330b67c098017c2e"
+    },
+    {
+     "name": "FOOT_RIGHT__TALUS_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/FOOT_RIGHT/TALUS_RIGHT.stl",
+     "bytes": 1568284,
+     "sha256": "6459e0c89cadf29e4bf84db35e4294e467088b29347f10f34a099426ceb6a0de"
+    },
+    {
+     "name": "HAND_LEFT__CAPITATE_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/CAPITATE_LEFT.stl",
+     "bytes": 294084,
+     "sha256": "8e865e51508b5e62130003b894d2bb171e7abb96a95deb6e66266a199b632d58"
+    },
+    {
+     "name": "HAND_LEFT__HAMATE_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/HAMATE_LEFT.stl",
+     "bytes": 234284,
+     "sha256": "fd62a8dfe9f41aec68ddd9ecf94cf7bf206feef95a01e77db38cf17e9c3c044e"
+    },
+    {
+     "name": "HAND_LEFT__LUNATE_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/LUNATE_LEFT.stl",
+     "bytes": 201684,
+     "sha256": "e84b476f5613c91abe052150c17e90a402a3b1f05ddf05f281dea4cbfd567057"
+    },
+    {
+     "name": "HAND_LEFT__METACARPAL_1_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/METACARPAL_1_LEFT.stl",
+     "bytes": 478284,
+     "sha256": "0e5fb56f97071708a84d5872617a5046b51293bc37e4b48ac4f8c5eecd6a7b80"
+    },
+    {
+     "name": "HAND_LEFT__METACARPAL_2_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/METACARPAL_2_LEFT.stl",
+     "bytes": 616884,
+     "sha256": "9c9bb77ed4dc9b7769eec1d86e2308300666a2e6d6f738a0abb850e0bb039169"
+    },
+    {
+     "name": "HAND_LEFT__METACARPAL_3_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/METACARPAL_3_LEFT.stl",
+     "bytes": 616484,
+     "sha256": "2af57e256fe76d1d77bd4391accc30aec91b722d4dd74ec70f4db3c926a7cb06"
+    },
+    {
+     "name": "HAND_LEFT__METACARPAL_4_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/METACARPAL_4_LEFT.stl",
+     "bytes": 415484,
+     "sha256": "20b677851876d12bdaa84ad58ff1b1f9eb57d7c6a9af2644901ab5871a11136b"
+    },
+    {
+     "name": "HAND_LEFT__METACARPAL_5_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/METACARPAL_5_LEFT.stl",
+     "bytes": 397084,
+     "sha256": "6959d814461115907199e325724b5aa317d931d295afda1b82d65414615758b5"
+    },
+    {
+     "name": "HAND_LEFT__PHALANGE_HAND_1_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/PHALANGE_HAND_1_LEFT.stl",
+     "bytes": 430484,
+     "sha256": "4b93015b5c03f80b5a80a3bc3f020b7304fed3b768966a8db3a7d85597b65339"
+    },
+    {
+     "name": "HAND_LEFT__PHALANGE_HAND_2_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/PHALANGE_HAND_2_LEFT.stl",
+     "bytes": 639084,
+     "sha256": "21a967832273bd5709f9e9a37dd1c4c29bea50b7c297051dc4ef58b10b8a882a"
+    },
+    {
+     "name": "HAND_LEFT__PHALANGE_HAND_3_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/PHALANGE_HAND_3_LEFT.stl",
+     "bytes": 748084,
+     "sha256": "e53ec471e9b5a0f3ecc39880e339e2ffab04e4f974328e88d12e916b96b35f51"
+    },
+    {
+     "name": "HAND_LEFT__PHALANGE_HAND_4_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/PHALANGE_HAND_4_LEFT.stl",
+     "bytes": 662884,
+     "sha256": "a36702992e2dbd3e12f9b9070afcd1ad4b032eb5847850acd6f79df61e950ef9"
+    },
+    {
+     "name": "HAND_LEFT__PHALANGE_HAND_5_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/PHALANGE_HAND_5_LEFT.stl",
+     "bytes": 457084,
+     "sha256": "355f9a44bbac69fd47328cd4f605df74a3b57ba3957645733816683528e06213"
+    },
+    {
+     "name": "HAND_LEFT__PISIFORM_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/PISIFORM_LEFT.stl",
+     "bytes": 101884,
+     "sha256": "c7001aa3db28cd26789bfbe9653852775316ab65277a672c935d181af53c17be"
+    },
+    {
+     "name": "HAND_LEFT__SCAPHOID_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/SCAPHOID_LEFT.stl",
+     "bytes": 274684,
+     "sha256": "6a9a1532f8a064b39a29821532400569c66b1f1522cb17dd377e57bdc265d802"
+    },
+    {
+     "name": "HAND_LEFT__TRAPEZIUM_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/TRAPEZIUM_LEFT.stl",
+     "bytes": 228284,
+     "sha256": "45bce5f01d29fdc069657e9f3cfd9ee65b0ca374e3385901eaa1997aad11193e"
+    },
+    {
+     "name": "HAND_LEFT__TRAPEZOID_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/TRAPEZOID_LEFT.stl",
+     "bytes": 92484,
+     "sha256": "e2a77561fa3254b17c7961963b1ae2e5a63f8d23bad67cd1135de1a0179fcfa1"
+    },
+    {
+     "name": "HAND_LEFT__TRIQUETRUM_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_LEFT/TRIQUETRUM_LEFT.stl",
+     "bytes": 158684,
+     "sha256": "f7bc7c1169350c65f75a4cacabed6819d4270393379b94ec66e3a45aaae929cd"
+    },
+    {
+     "name": "HAND_RIGHT__CAPITATE_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/CAPITATE_RIGHT.stl",
+     "bytes": 280084,
+     "sha256": "0a958406f2f598dbfbc42b6aa6125ac017acea668307a7216d052bf4e370d9f3"
+    },
+    {
+     "name": "HAND_RIGHT__HAMATE_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/HAMATE_RIGHT.stl",
+     "bytes": 232684,
+     "sha256": "7519293b5d0480bd0065ad1f019f546ab73f09392a89061f5f4e490d1f1a9bb2"
+    },
+    {
+     "name": "HAND_RIGHT__LUNATE_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/LUNATE_RIGHT.stl",
+     "bytes": 200484,
+     "sha256": "e2375935354c7884cc315388eab5dec3e39167557fd6cfbc7070638a21505597"
+    },
+    {
+     "name": "HAND_RIGHT__METACARPAL_1_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/METACARPAL_1_RIGHT.stl",
+     "bytes": 482284,
+     "sha256": "67ca5ef967a33049ef60b313b27994ff22d4ee4cb9c2c8e025af83519b960564"
+    },
+    {
+     "name": "HAND_RIGHT__METACARPAL_2_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/METACARPAL_2_RIGHT.stl",
+     "bytes": 615684,
+     "sha256": "c06c8aa9f75911cc6e5dc308e8b07df58652d729f068d1ae07f12e8934813750"
+    },
+    {
+     "name": "HAND_RIGHT__METACARPAL_3_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/METACARPAL_3_RIGHT.stl",
+     "bytes": 596684,
+     "sha256": "1e92cb430fd916644592da8156420676d72bfcc79b8d4ef9055ddab6598db7a3"
+    },
+    {
+     "name": "HAND_RIGHT__METACARPAL_4_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/METACARPAL_4_RIGHT.stl",
+     "bytes": 406484,
+     "sha256": "d7049b8da5307748aa7a1717019cea74a58378e83b4f0a60d8b7bd78e3dacca9"
+    },
+    {
+     "name": "HAND_RIGHT__METACARPAL_5_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/METACARPAL_5_RIGHT.stl",
+     "bytes": 386684,
+     "sha256": "aaa0310a1693b668aa03ad462eb3ca42a6d4ef6fa89f3c2bcbd5d8a0e20b25e4"
+    },
+    {
+     "name": "HAND_RIGHT__PHALANGE_HAND_1_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/PHALANGE_HAND_1_RIGHT.stl",
+     "bytes": 408684,
+     "sha256": "23d3f110985d9415e63bd5d2b85d867cdd40066657a0f036ea3d90f2bc885e1d"
+    },
+    {
+     "name": "HAND_RIGHT__PHALANGE_HAND_2_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/PHALANGE_HAND_2_RIGHT.stl",
+     "bytes": 652284,
+     "sha256": "17ac08da697a31acd0df93ccdee1e565f2cf27e041a72337e372bd4acde069a8"
+    },
+    {
+     "name": "HAND_RIGHT__PHALANGE_HAND_3_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/PHALANGE_HAND_3_RIGHT.stl",
+     "bytes": 711884,
+     "sha256": "32bb8a3bb9053aa9f24032d34969bdb47936712213456932dcd43f23c669cf77"
+    },
+    {
+     "name": "HAND_RIGHT__PHALANGE_HAND_4_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/PHALANGE_HAND_4_RIGHT.stl",
+     "bytes": 615284,
+     "sha256": "816c405e42048c029f7678ed04a5ba9c8bb795fc3ffcac518f274735d48cef52"
+    },
+    {
+     "name": "HAND_RIGHT__PHALANGE_HAND_5_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/PHALANGE_HAND_5_RIGHT.stl",
+     "bytes": 451084,
+     "sha256": "0974c747c7e099761d3419a182516503c89d7f4d471d92a17705d300af23574b"
+    },
+    {
+     "name": "HAND_RIGHT__PISIFORM_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/PISIFORM_RIGHT.stl",
+     "bytes": 109684,
+     "sha256": "5fbf889b042eadf0f7f12f308ef1eeaa50e317e5fc0c94f5937d78f82baac6d4"
+    },
+    {
+     "name": "HAND_RIGHT__SCAPHOID_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/SCAPHOID_RIGHT.stl",
+     "bytes": 265284,
+     "sha256": "8a89150b11f09513e40778545f56492b1b164232737f391ffbf6459cbdb783d0"
+    },
+    {
+     "name": "HAND_RIGHT__TRAPEZIUM_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/TRAPEZIUM_RIGHT.stl",
+     "bytes": 200484,
+     "sha256": "5e4428d0864f064f67b1f7de5cd782a40cff59f594db4f9ea55371873743e9e2"
+    },
+    {
+     "name": "HAND_RIGHT__TRAPEZOID_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/TRAPEZOID_RIGHT.stl",
+     "bytes": 132684,
+     "sha256": "65f0d1bb89a43ef750fad8a318bb7744fbc20fb741db8ed930ec286a869f3fce"
+    },
+    {
+     "name": "HAND_RIGHT__TRIQUETRUM_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/HAND_RIGHT/TRIQUETRUM_RIGHT.stl",
+     "bytes": 160084,
+     "sha256": "855c06b9279e4ce7b12191534224bf20108fcdad6ba4b4b2aa9dab1109419c89"
+    },
+    {
+     "name": "LOWER_EXTREMITY_LEFT__FEMUR_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/LOWER_EXTREMITY_LEFT/FEMUR_LEFT.stl",
+     "bytes": 12512884,
+     "sha256": "5881c6585151527f1d584ed705c0ebabe0117ff7edc79fbeecd80a036812cdbb"
+    },
+    {
+     "name": "LOWER_EXTREMITY_LEFT__FIBULA_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/LOWER_EXTREMITY_LEFT/FIBULA_LEFT.stl",
+     "bytes": 3044284,
+     "sha256": "12c091d23e0c17b36730112d14087e56f270d38b0d1c73b792b3622e2e6fc67b"
+    },
+    {
+     "name": "LOWER_EXTREMITY_LEFT__HIP_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/LOWER_EXTREMITY_LEFT/HIP_LEFT.stl",
+     "bytes": 14247084,
+     "sha256": "3cbe60c7f7e1c1ccfa4413a7961f77e18f0f387d1af677d75906fcb4d988155c"
+    },
+    {
+     "name": "LOWER_EXTREMITY_LEFT__PATELLA_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/LOWER_EXTREMITY_LEFT/PATELLA_LEFT.stl",
+     "bytes": 995884,
+     "sha256": "15289d078c8c9cd009cdcbcf8d38e99d8d5752d77710bfffeadbfe10ca0e7898"
+    },
+    {
+     "name": "LOWER_EXTREMITY_LEFT__TIBIA_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/LOWER_EXTREMITY_LEFT/TIBIA_LEFT.stl",
+     "bytes": 8185284,
+     "sha256": "e9a1d2d03e38f243b02842dca44ae3262f05df8f263bbdb79f73210381adc8d6"
+    },
+    {
+     "name": "LOWER_EXTREMITY_RIGHT__FEMUR_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/LOWER_EXTREMITY_RIGHT/FEMUR_RIGHT.stl",
+     "bytes": 12554884,
+     "sha256": "a930a914cbca23ccb7b3b50e5fa8f34fa287b3b94475a130f30f875301d2243a"
+    },
+    {
+     "name": "LOWER_EXTREMITY_RIGHT__FIBULA_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/LOWER_EXTREMITY_RIGHT/FIBULA_RIGHT.stl",
+     "bytes": 3059684,
+     "sha256": "492810f8ad4c9212d6947f688107b71bc18de92dab92ca2c2cb6d710a11cea00"
+    },
+    {
+     "name": "LOWER_EXTREMITY_RIGHT__HIP_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/LOWER_EXTREMITY_RIGHT/HIP_RIGHT.stl",
+     "bytes": 14075284,
+     "sha256": "d944c7eb45ce939ace9564242411aa171710834893568960cd6324d67c3a5dfa"
+    },
+    {
+     "name": "LOWER_EXTREMITY_RIGHT__PATELLA_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/LOWER_EXTREMITY_RIGHT/PATELLA_RIGHT.stl",
+     "bytes": 1020684,
+     "sha256": "dc84c0ccaa2bc912001b8b233f1b1305ec4c93adb616313c02d8421d3c000773"
+    },
+    {
+     "name": "LOWER_EXTREMITY_RIGHT__TIBIA_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/LOWER_EXTREMITY_RIGHT/TIBIA_RIGHT.stl",
+     "bytes": 8255684,
+     "sha256": "ed904c2986ce86ec55b284dd950e40ab870810ccbf109fc06c6c40f53c0fb9e8"
+    },
+    {
+     "name": "SKULL__SKULL_CRANIAL_MAXILLA.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SKULL/SKULL_CRANIAL_MAXILLA.stl",
+     "bytes": 41478484,
+     "sha256": "45062e731484a25ce2811dc0a9dd54a7daf15af2a78d2e0573516b8d71d3d647"
+    },
+    {
+     "name": "SKULL__SKULL_MANDIBLE.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SKULL/SKULL_MANDIBLE.stl",
+     "bytes": 3785484,
+     "sha256": "97288a0372c82f3d88e417a31dbdf998265ca838924d7b5683e19bd7858e3bc4"
+    },
+    {
+     "name": "SPINAL_COLUMN__SACRUM.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/SACRUM.stl",
+     "bytes": 9572284,
+     "sha256": "0c6faeb1ded299835d8279714aa936e1b075c97bc38b2b6b03856a610ee83b2a"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_C1.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_C1.stl",
+     "bytes": 1585684,
+     "sha256": "7dd9cdb6e968510bbacd7b876751060f1a89d6c5b8b6d52807a011736003daec"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_C2.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_C2.stl",
+     "bytes": 1409284,
+     "sha256": "76fa75851e0cd789f53ca1d36de4572f489c5b5e3966ed257af6ae2851f48712"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_C3.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_C3.stl",
+     "bytes": 1047884,
+     "sha256": "a4addfe285c809ea1a08a2fa473e54178f4de42d36e0676af8ec01e204c5fc8f"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_C4.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_C4.stl",
+     "bytes": 1062484,
+     "sha256": "2bef47d456ed8b650acde6a3d95e3a819e4f01e50e73948f43e62c8c2b5754f2"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_C5.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_C5.stl",
+     "bytes": 1215484,
+     "sha256": "635420f4f320c1acb45b1e19a84a405d113798055b2e577324f59f50acd93be1"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_C6.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_C6.stl",
+     "bytes": 1266884,
+     "sha256": "4f0453371c3accad17b6634e2e942c3bb250693a0f8b50c54f08c68b56c28c2f"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_C7.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_C7.stl",
+     "bytes": 1459684,
+     "sha256": "809752ad70503618b7a8edf7d123e4ae3ffdaa59ff0a9f4a2d5bf417eefe326f"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_L1.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_L1.stl",
+     "bytes": 2637884,
+     "sha256": "21bbe40bfad300e6c819334a882309d5a3bfff5e8a3af33042ab75db6e41486d"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_L2.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_L2.stl",
+     "bytes": 3041284,
+     "sha256": "3706737038f054b0aa1e0243d6dc36533ba01b96d0cea21dcd8545c094b3d8c8"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_L3.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_L3.stl",
+     "bytes": 3448284,
+     "sha256": "bac37952a1cd18e71e0bdf9a2ff3e468e1757665a851a251a276155921bbe4be"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_L4.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_L4.stl",
+     "bytes": 3515684,
+     "sha256": "786dca033144262d49b0ac7277efbc281c76218d3af4212360530da585caf978"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_L5.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_L5.stl",
+     "bytes": 3395884,
+     "sha256": "b9b534f154495d030ec154cadcda54c29f3dbe68316956d6ccec472dae6495d3"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_L6.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_L6.stl",
+     "bytes": 3560484,
+     "sha256": "d202836faa4d31a6eae98ee0c2bfb400c4fc9744dd14375377455ddbc29436c9"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_T1.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T1.stl",
+     "bytes": 1607684,
+     "sha256": "6c84e7ecc0aa7cc560b8045a9cc5e6584a6249824f1b63c667175441555ed6c0"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_T10.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T10.stl",
+     "bytes": 2078684,
+     "sha256": "b8aec8ccee959236ad505ac9247859972643d5265f9cc522bf19e912dc68d95f"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_T11.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T11.stl",
+     "bytes": 2146684,
+     "sha256": "2096e81a0887dd3af24d1b6b3ae5cf093697207277600103dc76425a75ede1c4"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_T12.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T12.stl",
+     "bytes": 2285684,
+     "sha256": "660cf2c8373b11f93708bc926664234d777f00e64cbf13d67bae166428b9c022"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_T2.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T2.stl",
+     "bytes": 1657884,
+     "sha256": "3e12da74c6e41cb6a42dd3c57972c276c8932c624c8035b1572e8f8f05e5ba2e"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_T3.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T3.stl",
+     "bytes": 1684484,
+     "sha256": "237f6d35ac319818d082f48ae1ab8f06c31d10e8c82d6b1bfd3b8735ec12301a"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_T4.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T4.stl",
+     "bytes": 1662084,
+     "sha256": "d1ad318a49b24ee8b4b219c53ae05672c47f4dd8a934a4d0e58ecffa84dad34e"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_T5.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T5.stl",
+     "bytes": 1659884,
+     "sha256": "541125f7ee27550cf3a8a7a4d70a941e04d1371067dc868ee2fa8b37314fe14d"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_T6.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T6.stl",
+     "bytes": 1711284,
+     "sha256": "a1483acf7dd6f9a05e63ff7be0476c94e8402af8e0641d09a394f82cc7826b66"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_T7.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T7.stl",
+     "bytes": 1784884,
+     "sha256": "a02439f29810d3f5b95140634c6899d5de0e64fc0c066e3e150b101fa5fbb88c"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_T8.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T8.stl",
+     "bytes": 1868484,
+     "sha256": "4ec528beb311b6f08c8abf056a2e5bffd1e0a7926d791b47f40a6b51dddf1dd5"
+    },
+    {
+     "name": "SPINAL_COLUMN__VERTEBRA_T9.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/SPINAL_COLUMN/VERTEBRA_T9.stl",
+     "bytes": 1879884,
+     "sha256": "cc79491d970c0ab0d16bfddb9a195b49f2818998ee7351ab518f2591a48f46c8"
+    },
+    {
+     "name": "THORAX__RIB_10_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_10_LEFT.stl",
+     "bytes": 1646684,
+     "sha256": "5db524edd7af95f957ea891297d1fb4d685edd1752e3bfa17f72ce72c6293fe9"
+    },
+    {
+     "name": "THORAX__RIB_10_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_10_RIGHT.stl",
+     "bytes": 1469284,
+     "sha256": "b5aa1da8bfd29a80dcea8ac4e01decbdef0f956ff8e6adf7a6512f693e9a8cd4"
+    },
+    {
+     "name": "THORAX__RIB_11_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_11_LEFT.stl",
+     "bytes": 1213884,
+     "sha256": "ffd148b9753656c1ba784e350a0431937776d2f4c4195d20da09f3da82e815bd"
+    },
+    {
+     "name": "THORAX__RIB_11_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_11_RIGHT.stl",
+     "bytes": 1272084,
+     "sha256": "fa6d52d81c3a72bc6176786bba9ff252c6bf5fcd79b373fe9d73a3f382dbb341"
+    },
+    {
+     "name": "THORAX__RIB_12_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_12_LEFT.stl",
+     "bytes": 724484,
+     "sha256": "38d8c08a691779f86e35c2a9c560ddc9ada094833fab7c41c9834d5472334463"
+    },
+    {
+     "name": "THORAX__RIB_12_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_12_RIGHT.stl",
+     "bytes": 912484,
+     "sha256": "93ec54ad3005d23746dc6e96ba582c19ddb3c432f3221f4576ac5b784218da2c"
+    },
+    {
+     "name": "THORAX__RIB_1_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_1_LEFT.stl",
+     "bytes": 1321884,
+     "sha256": "241d337a9e7d1108b160311818070d7f9d2dd7889f5a16c3f4f0710eb052b76f"
+    },
+    {
+     "name": "THORAX__RIB_1_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_1_RIGHT.stl",
+     "bytes": 1438084,
+     "sha256": "0af506a41bf460ea989b5750f473c342efb5cff81e5ebed105af9bb37985e066"
+    },
+    {
+     "name": "THORAX__RIB_2_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_2_LEFT.stl",
+     "bytes": 1626884,
+     "sha256": "600067946dbd938a0117c1511382b9e9c7e28ef1c054dc1dc8f83de94a283353"
+    },
+    {
+     "name": "THORAX__RIB_2_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_2_RIGHT.stl",
+     "bytes": 1532884,
+     "sha256": "9034bdb3887b546106fdd3efc5d85d614680fe3f6246b0f8aa82a2eafa3a80e4"
+    },
+    {
+     "name": "THORAX__RIB_3_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_3_LEFT.stl",
+     "bytes": 1771084,
+     "sha256": "ff91fb78e9d944438b82c54719cf4a9203dad1b4b47a87c6458de67f6cf0d2b6"
+    },
+    {
+     "name": "THORAX__RIB_3_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_3_RIGHT.stl",
+     "bytes": 1699484,
+     "sha256": "9143bf522b2cdeba6472a87fb31227ff48e118394d7a00012c8743a9c24327de"
+    },
+    {
+     "name": "THORAX__RIB_4_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_4_LEFT.stl",
+     "bytes": 1864084,
+     "sha256": "d8842820d232088d64c12f59892ef97cc610d946ee03ec339f5b841cdec805e1"
+    },
+    {
+     "name": "THORAX__RIB_4_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_4_RIGHT.stl",
+     "bytes": 1818684,
+     "sha256": "cc68509513533558b282cef9966e8eaf83c6af59c44c7081fb5fb1af0fc5a4fb"
+    },
+    {
+     "name": "THORAX__RIB_5_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_5_LEFT.stl",
+     "bytes": 1969684,
+     "sha256": "61c0defc7771f70c64f5f0f4542870272b76d0d28b41d8a8032c3c45ed0ba123"
+    },
+    {
+     "name": "THORAX__RIB_5_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_5_RIGHT.stl",
+     "bytes": 1937684,
+     "sha256": "c455926565d3805fb14950e6d3b2f37aa58a40f8a0aa9f5312dc3d16c5fa6028"
+    },
+    {
+     "name": "THORAX__RIB_6_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_6_LEFT.stl",
+     "bytes": 1959884,
+     "sha256": "e91844eb898265bb24224ef0427c593a65a521fc6a20fe830004efa72cadc8be"
+    },
+    {
+     "name": "THORAX__RIB_6_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_6_RIGHT.stl",
+     "bytes": 2003484,
+     "sha256": "19deb834142eb48ddf09547ffdbc4e2262d6cb8eea74e6e599a167179651bacf"
+    },
+    {
+     "name": "THORAX__RIB_7_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_7_LEFT.stl",
+     "bytes": 2115084,
+     "sha256": "1056370d172c8c7b02381524d63919f7835b2a776ab5b420b249ed3a5790c0e3"
+    },
+    {
+     "name": "THORAX__RIB_7_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_7_RIGHT.stl",
+     "bytes": 2141284,
+     "sha256": "a80a66e61a86bd44cad1e242fd9825432c49807e39b83c021c7bbba55bc7fa8c"
+    },
+    {
+     "name": "THORAX__RIB_8_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_8_LEFT.stl",
+     "bytes": 2048884,
+     "sha256": "7a4b97117d392871c81201bbb4a23865a8cfeee4d4cad4c29280917fdac77d10"
+    },
+    {
+     "name": "THORAX__RIB_8_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_8_RIGHT.stl",
+     "bytes": 1997684,
+     "sha256": "48a6db4d7a6ee66c890ff085f3e054033f928924548ae5027ae2141cba2d6d1c"
+    },
+    {
+     "name": "THORAX__RIB_9_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_9_LEFT.stl",
+     "bytes": 1869284,
+     "sha256": "7d0c1d088c728fa39de8c80c6fbf50a90c83c757009065db8fdb7edfcdfd7e81"
+    },
+    {
+     "name": "THORAX__RIB_9_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/RIB_9_RIGHT.stl",
+     "bytes": 1884084,
+     "sha256": "feb3c1ed2ad3b96b756e44a264c1e8b3db94d33bbf6b1297f199275bd001d7f9"
+    },
+    {
+     "name": "THORAX__STERNUM.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/THORAX/STERNUM.stl",
+     "bytes": 3089284,
+     "sha256": "896732557208adaa75e569ac9d976223dda0db60ab8a16951277118483acc2ad"
+    },
+    {
+     "name": "UPPER_EXTREMITY_LEFT__CLAVICLE_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/UPPER_EXTREMITY_LEFT/CLAVICLE_LEFT.stl",
+     "bytes": 1879284,
+     "sha256": "c2fa2f35a11035d40d2d2eaa60f6fffb3851d7890a46c5c8ff92429d7615fa35"
+    },
+    {
+     "name": "UPPER_EXTREMITY_LEFT__HUMERUS_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/UPPER_EXTREMITY_LEFT/HUMERUS_LEFT.stl",
+     "bytes": 5721884,
+     "sha256": "9431e76d848093fc3966e3b805d9a52ac13a349e8076811beac275f8f92432d5"
+    },
+    {
+     "name": "UPPER_EXTREMITY_LEFT__RADIUS_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/UPPER_EXTREMITY_LEFT/RADIUS_LEFT.stl",
+     "bytes": 2573884,
+     "sha256": "5f8c1007fa5f431fd56fa95408646e76043f2ac94467cc5f8c7d127393ab6baf"
+    },
+    {
+     "name": "UPPER_EXTREMITY_LEFT__SCAPULA_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/UPPER_EXTREMITY_LEFT/SCAPULA_LEFT.stl",
+     "bytes": 7382684,
+     "sha256": "6a3808a243deca0c1dbca12775d8c41f33188f736d196efc138df86867bb6268"
+    },
+    {
+     "name": "UPPER_EXTREMITY_LEFT__ULNA_LEFT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/UPPER_EXTREMITY_LEFT/ULNA_LEFT.stl",
+     "bytes": 2850084,
+     "sha256": "f1ad7953a1e693d6a275bbf31b24cc7087085435d64de87edd4b336daffd09ae"
+    },
+    {
+     "name": "UPPER_EXTREMITY_RIGHT__CLAVICLE_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/UPPER_EXTREMITY_RIGHT/CLAVICLE_RIGHT.stl",
+     "bytes": 1988484,
+     "sha256": "4780e63652063450a50f84dd8b668683e30068cbccbec83e3b72495be1f3280c"
+    },
+    {
+     "name": "UPPER_EXTREMITY_RIGHT__HUMERUS_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/UPPER_EXTREMITY_RIGHT/HUMERUS_RIGHT.stl",
+     "bytes": 5154284,
+     "sha256": "475acd35ae0d5b8925ad6b47672d6cda6d71e6947e8c05ca4735f85c7897d3dd"
+    },
+    {
+     "name": "UPPER_EXTREMITY_RIGHT__RADIUS_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/UPPER_EXTREMITY_RIGHT/RADIUS_RIGHT.stl",
+     "bytes": 2190084,
+     "sha256": "2f2370fcb1cf556f93873c1c2c80014f86bead8acf6bfb563d0beb5c4692f565"
+    },
+    {
+     "name": "UPPER_EXTREMITY_RIGHT__SCAPULA_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/UPPER_EXTREMITY_RIGHT/SCAPULA_RIGHT.stl",
+     "bytes": 7354684,
+     "sha256": "837f3725a315bd443f0945fc8bf58f72397efb4c762171ae1fc6a301be33c274"
+    },
+    {
+     "name": "UPPER_EXTREMITY_RIGHT__ULNA_RIGHT.stl",
+     "url": "https://huggingface.co/datasets/BoneHub/visible-human-3d-models/resolve/9cdfccfc74a42ea657c2adf055513e6371239f49/visible_human_3d_models/CT/Mesh/02_Female/UPPER_EXTREMITY_RIGHT/ULNA_RIGHT.stl",
+     "bytes": 1431484,
+     "sha256": "291810ccbc225e3264a8fc91ec024784b29750297a3707a02063f23a90e7ffda"
+    }
+   ],
+   "size_bytes": 303532012,
+   "checksum": "per file below"
+  },
+  {
+   "id": "denver-female",
+   "name": "University of Denver Visible Human female, lower body: final 3D STL models (muscles, bones, ligaments, cartilages, fat)",
+   "kind": "body model",
+   "default": false,
+   "folder": "denver",
+   "used_for": "Published muscle, ligament and cartilage shapes of the same woman's lower body, for the woman model.",
+   "official_page": "https://digitalcommons.du.edu/visiblehuman/1/",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "credit": "University of Denver, Center for Orthopaedic Biomechanics: Visible Human female lower-body dataset (Nature Scientific Data 2022, doi 10.1038/s41597-022-01905-2), CC BY 4.0.",
+   "access": {
+    "needs_account": false,
+    "script_refused": "The site answers scripts with HTTP 403. Open the page, press 'Download Final 3D STL Models (87.8 MB)' and save it as denver-final-stl.zip in the folder named by --local (or ACE_LOCAL_COPIES). ACE then uses that copy only if its sha256 matches."
+   },
+   "checksum_note": "sha256 of the file read on 2026-12-31 (the site publishes none)",
+   "files": [
+    {
+     "name": "denver-final-stl.zip",
+     "url": "https://digitalcommons.du.edu/cgi/viewcontent.cgi?filename=11&article=1001&context=visiblehuman&type=additional",
+     "bytes": 92019989,
+     "sha256": "9886eda040f6087bbb65182530f8bd262be456f366b155025c12b3dc56da774e"
+    }
+   ],
+   "size_bytes": 92019989,
+   "checksum": "9886eda040f6087bbb65182530f8bd262be456f366b155025c12b3dc56da774e"
+  }
+ ],
+ "tools": [
+  {
+   "id": "totalsegmentator",
+   "name": "TotalSegmentator (tasks total, total_mr, vertebrae_mr)",
+   "used_for": "Places scans on the body and traces bones, organs, muscles.",
+   "default_on": true,
+   "official_page": "https://github.com/wasserth/TotalSegmentator",
+   "install": "pip install TotalSegmentator",
+   "license": "Code Apache-2.0. Weights of the open tasks (31, including total, total_mr, vertebrae_mr): open for any use by its own page. 15 tasks need a license (not used).",
+   "credit": "Wasserthal et al., Radiology: AI 2023; Akinci D'Antonoli et al., Radiology 2025.",
+   "weights": "downloaded by the tool itself from github.com/wasserth/TotalSegmentator/releases (about 1.6 GB for the default CT and MR tasks; no checksum published)"
+  },
+  {
+   "id": "totalspineseg",
+   "name": "TotalSpineSeg",
+   "used_for": "Vertebrae, discs and cord outlines.",
+   "default_on": true,
+   "official_page": "https://github.com/neuropoly/totalspineseg",
+   "install": "pip install totalspineseg",
+   "license": "Code LGPL-3.0. Weights: license not stated separately.",
+   "credit": "Neuropoly, see the page.",
+   "weights": "two zips of about 1.05 GB each from the r20260730 release, sha256 published (781f81e8c94feccd3cef17d819ba5c293b506e9b1f2b106fc5e31b9dd85887b0, 494c640ab8cb25475bd0fc4338c0931d37079af9dd19403879335c3908c06b46)"
+  },
+  {
+   "id": "musclemap",
+   "name": "MuscleMap",
+   "used_for": "Muscle outlines.",
+   "default_on": true,
+   "official_page": "https://github.com/MuscleMap/MuscleMap",
+   "install": "git clone, then pip install -e . (no PyPI package)",
+   "license": "Code MIT. Weights MIT per the LICENSE file in each Zenodo record (two records, leg and pelvis, are tagged CC BY 4.0 in the Zenodo metadata).",
+   "credit": "MuscleMap authors, see the page.",
+   "weights": "six Zenodo records, 54 to 105 MB each, md5 published (Zenodo 19631081, 19633115, 19633057, 19632902, 19633000, 21929873)"
+  },
+  {
+   "id": "nninteractive",
+   "name": "nnInteractive",
+   "used_for": "Click-to-outline. OFF by default.",
+   "default_on": false,
+   "official_page": "https://github.com/MIC-DKFZ/nnInteractive",
+   "install": "pip install nnInteractive",
+   "license": "Code Apache-2.0. Weights CC BY-NC-SA 4.0: NON-COMMERCIAL.",
+   "credit": "Isensee et al., see the page.",
+   "weights": "Hugging Face MIC-DKFZ/nnInteractive, 411 MB, sha256 published, not gated"
+  },
+  {
+   "id": "nv-segment-ctmr",
+   "name": "NV-Segment-CTMR",
+   "used_for": "Segmentation of many structures. OFF by default.",
+   "default_on": false,
+   "official_page": "https://huggingface.co/nvidia/NV-Segment-CTMR",
+   "install": "see the model page (MONAI 1.5.0, Linux)",
+   "license": "Code Apache-2.0. Weights: NVIDIA OneWay Non-Commercial License, research only.",
+   "credit": "NVIDIA; cite VISTA3D, He et al., arXiv 2406.05285.",
+   "weights": "Hugging Face nvidia/NV-Segment-CTMR, 872 MB, sha256 published, not gated"
+  },
+  {
+   "id": "spinenet-v2",
+   "name": "SpineNet V2 (University of Oxford, VGG)",
+   "used_for": "Spine detection and grading. OFF by default.",
+   "default_on": false,
+   "official_page": "https://github.com/rwindsor1/SpineNet",
+   "install": "see the page",
+   "license": "Its own terms of access: free for non-commercial research only. Using it means agreeing to those terms: ACE does not do that for you.",
+   "credit": "Windsor et al., SpineNetV2 technical report (arXiv 2205.01683).",
+   "weights": "four files, 822 MB in all, from robots.ox.ac.uk/~vgg/research/spinenet/weights (no checksum published)"
+  }
+ ],
+ "bundled": [
+  {
+   "name": "three.js r160",
+   "in": "app/viewer/lib/three.module.min.js",
+   "license": "MIT",
+   "credit": "Copyright 2010-2023 three.js authors",
+   "page": "https://github.com/mrdoob/three.js"
+  },
+  {
+   "name": "Draco decoder",
+   "in": "app/viewer/lib/draco",
+   "license": "Apache-2.0",
+   "credit": "Google / Draco authors (the decoder files do not state their version)",
+   "page": "https://github.com/google/draco"
+  },
+  {
+   "name": "EB Garamond",
+   "in": "app/src/font, app/EBGaramond-OFL.txt",
+   "license": "SIL Open Font License 1.1",
+   "credit": "Copyright 2017 The EB Garamond Project Authors",
+   "page": "https://github.com/octaviopardo/EBGaramond12"
+  },
+  {
+   "name": "Icons (11)",
+   "in": "app/viewer/icons",
+   "license": "CC BY 3.0 (Noun Project, free use)",
+   "credit": "OPEN: one line per icon with its creator is still to be written before release. The Noun Project gives no fixed credit format; CC BY 3.0 asks for the creator's name, the title and a link.",
+   "page": "https://thenounproject.com/legal/"
+  },
+  {
+   "name": "Python libraries, installed by pip, not copied here",
+   "in": "pyproject.toml",
+   "license": "numpy BSD-3-Clause AND 0BSD AND MIT AND CC0-1.0; scipy and scikit-image BSD; nibabel and pydicom MIT; pypdf (optional) BSD-3-Clause",
+   "credit": "their authors",
+   "page": "https://pypi.org/"
+  }
+ ]
+}

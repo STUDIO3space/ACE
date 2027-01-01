@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use ACE, please credit it as below."
+title: "ACE: Anatomical Comparison Environment"
+type: software
+authors:
+  - family-names: Straz
+    given-names: "Jamie Moshe"
+    affiliation: "Studio 3"
+version: 0.2.0
+license: LicenseRef-ACE-1
+license-url: "LICENSE"
+abstract: "Source available, free for personal use, research and education. Patent pending."

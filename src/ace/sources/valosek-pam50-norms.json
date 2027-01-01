@@ -1,0 +1,43 @@
+{
+  "id": "valosek-pam50-norms",
+  "title": "Healthy cervical cord size in PAM50 space: norm tables, 203 adults (105 men, 98 women)",
+  "kind": "table",
+  "license": "CC0 (Zenodo record); code repository MIT",
+  "citation": "Valosek J et al. A database of the healthy human spinal cord morphometry in the PAM50 template space. Zenodo, 2023. https://doi.org/10.5281/zenodo.10002180 (NeuroLibre preprint)",
+  "landing": "https://zenodo.org/records/10002180",
+  "cohort": {"age_mean": 28.7, "age_sd": 5.6, "ages": "healthy adults, mean age 28.7 (sd 5.6)", "note": "from its table 1"},
+  "notes": ["Mean and spread of cord cross-section area at each vertebra and disc level, by sex (spine-generic volunteers).",
+            "Young healthy adults only: a person far from age 29 is not well matched; ACE says so."],
+  "files": [
+    {"url": "https://zenodo.org/api/records/10002180/files/Dataset_10.55458_NeuroLibre_00017_5694fa.zip/content",
+     "save_as": "valosek_pam50.zip", "sha256": "bddf8110965746a5a9fd91729025992beda9e97136f80e8afe0afd58bb3c24c8",
+     "member": "PAM50-normalized-metrics-neurolibre/table_3-normative_values_105_males.csv",
+     "table": {"format": "meansd", "n": 105, "applies_to": {"sex": "M"}, "measures": [
+        {"name": "cord_area_C2_C3", "row": "Disc C2-C3", "column": "CSA [mm²]", "unit": "mm2"},
+        {"name": "cord_area_at_C3", "row": "Level C3", "column": "CSA [mm²]", "unit": "mm2"},
+        {"name": "cord_area_at_C4", "row": "Level C4", "column": "CSA [mm²]", "unit": "mm2"},
+        {"name": "cord_area_at_C5", "row": "Level C5", "column": "CSA [mm²]", "unit": "mm2"},
+        {"name": "cord_area_at_C6", "row": "Level C6", "column": "CSA [mm²]", "unit": "mm2"},
+        {"name": "cord_area_at_C7", "row": "Level C7", "column": "CSA [mm²]", "unit": "mm2"}]}},
+    {"url": "https://zenodo.org/api/records/10002180/files/Dataset_10.55458_NeuroLibre_00017_5694fa.zip/content",
+     "save_as": "valosek_pam50.zip", "sha256": "bddf8110965746a5a9fd91729025992beda9e97136f80e8afe0afd58bb3c24c8",
+     "member": "PAM50-normalized-metrics-neurolibre/table_4-normative_values_98_females.csv",
+     "table": {"format": "meansd", "n": 98, "applies_to": {"sex": "F"}, "measures": [
+        {"name": "cord_area_C2_C3", "row": "Disc C2-C3", "column": "CSA [mm²]", "unit": "mm2"},
+        {"name": "cord_area_at_C3", "row": "Level C3", "column": "CSA [mm²]", "unit": "mm2"},
+        {"name": "cord_area_at_C4", "row": "Level C4", "column": "CSA [mm²]", "unit": "mm2"},
+        {"name": "cord_area_at_C5", "row": "Level C5", "column": "CSA [mm²]", "unit": "mm2"},
+        {"name": "cord_area_at_C6", "row": "Level C6", "column": "CSA [mm²]", "unit": "mm2"},
+        {"name": "cord_area_at_C7", "row": "Level C7", "column": "CSA [mm²]", "unit": "mm2"}]}},
+    {"url": "https://zenodo.org/api/records/10002180/files/Dataset_10.55458_NeuroLibre_00017_5694fa.zip/content",
+     "save_as": "valosek_pam50.zip", "sha256": "bddf8110965746a5a9fd91729025992beda9e97136f80e8afe0afd58bb3c24c8",
+     "member": "PAM50-normalized-metrics-neurolibre/table_2-normative_values_whole_cohort_203_subjects.csv",
+     "table": {"format": "meansd", "n": 203, "applies_to": {}, "measures": [
+        {"name": "cord_area_C2_C3", "row": "Disc C2-C3", "column": "CSA [mm²]", "unit": "mm2"},
+        {"name": "cord_area_at_C3", "row": "Level C3", "column": "CSA [mm²]", "unit": "mm2"},
+        {"name": "cord_area_at_C4", "row": "Level C4", "column": "CSA [mm²]", "unit": "mm2"},
+        {"name": "cord_area_at_C5", "row": "Level C5", "column": "CSA [mm²]", "unit": "mm2"},
+        {"name": "cord_area_at_C6", "row": "Level C6", "column": "CSA [mm²]", "unit": "mm2"},
+        {"name": "cord_area_at_C7", "row": "Level C7", "column": "CSA [mm²]", "unit": "mm2"}]}}
+  ]
+}

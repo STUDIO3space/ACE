@@ -1,0 +1,20 @@
+{
+ "build": "own",
+ "default": "person",
+ "people": {},
+ "features": {
+  "compare": false,
+  "genes": false,
+  "report": false,
+  "upload": false,
+  "dims": false,
+  "coverage": false,
+  "views": true,
+  "words": false,
+  "switch": false,
+  "source": true
+ },
+ "sizes": {
+  "_bundle": 307231
+ }
+}

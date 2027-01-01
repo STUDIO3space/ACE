@@ -1,0 +1,21 @@
+{
+  "id": "spine-generic-multi",
+  "title": "Spine Generic, multi-subject: who is in it (sex, age, height)",
+  "kind": "demographics",
+  "license": "CC BY 4.0 (dataset LICENSE file; read at source 2026-12-26)",
+  "citation": "Cohen-Adad J et al. Sci Data 8, 219 (2021). https://github.com/spine-generic/data-multi-subject",
+  "landing": "https://github.com/spine-generic/data-multi-subject",
+  "notes": ["Shows how many healthy people in this open database match your sex, age and height.",
+            "The images are large (git-annex); per-person cord measures need Spinal Cord Toolbox on them: add them as a table source when you have them."],
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/spine-generic/data-multi-subject/master/participants.tsv",
+      "save_as": "participants.tsv",
+      "table": {
+        "format": "tsv",
+        "people_columns": {"sex": "sex", "age": "age", "height": "height"},
+        "measures": []
+      }
+    }
+  ]
+}

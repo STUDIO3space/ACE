@@ -1,0 +1,23 @@
+{
+  "id": "spine-generic-single",
+  "title": "Spine Generic, single subject, 19 scanners (cord area C2-C3, T2w)",
+  "kind": "repeatability",
+  "license": "CC0 in its dataset_description.json; CC BY 4.0 in its LICENSE file: treat as CC BY 4.0 and cite",
+  "citation": "Cohen-Adad J et al. Open-access quantitative MRI data of the spinal cord and reproducibility across participants, sites and manufacturers. Sci Data 8, 219 (2021). https://github.com/spine-generic/data-single-subject",
+  "landing": "https://github.com/spine-generic/data-single-subject",
+  "notes": ["One healthy person scanned at many sites: gives the scan-to-scan spread (the error), not a norm for other people."],
+  "files": [
+    {
+      "url": "https://github.com/spine-generic/data-single-subject/releases/download/r20200914/spine_generic_single_20200914.zip",
+      "save_as": "spine_generic_single_20200914.zip",
+      "sha256": null,
+      "member": "spine_generic_single_20200914/results/csa-SC_T2w.csv",
+      "table": {
+        "format": "csv",
+        "measures": [
+          {"name": "cord_area_C2_C3", "column": "MEAN(area)", "where": {"VertLevel": "2:3"}, "unit": "mm2"}
+        ]
+      }
+    }
+  ]
+}

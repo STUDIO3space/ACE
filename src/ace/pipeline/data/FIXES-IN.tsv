@@ -1,0 +1,14 @@
+fault	check	commit	check_id	status
+skull or head top runs to a point, skull too high over the brain	head outline (skull cap, scalp, skin) against the reference profile in its own size, front and side	ca9d1e2	fit_round	IN
+muscle comes through the layer over it	every covering layer outside what it covers, share outside per pair, also on the built page	860edca	muscle_through_layer	IN
+torn or folded muscles	folds and ragged edges per muscle after every step	bacf4b1	fit_whole	IN
+vertebrae single, tilted, gaps	pair distances	ca9d1e2	fit_chain	IN
+shoulders and knees apart	joint gaps	bacf4b1	fit_joints	IN
+unscanned lower legs uneven	left and right hang	bacf4b1	fit_even	IN
+parts missing from the original	part count in = drawn + left out with a reason	3470d8f	parts_in_out	IN
+part of the other sex or outside its area	list gate	3470d8f	list_gate	IN
+breast seen as fat over a pressed muscle, glands drawn on top	chest cut picture and draw order test	1cfac51	breast_order	IN
+two tracers at once, run dies with its job, finished work redone	start test	3470d8f	start_once	IN
+breast missing, ducts float		3470d8f	groups_whole	IN
+female standard is a male body		8d47978	female_real	IN
+reference not the closest person		5c5ed88	closest_person	IN

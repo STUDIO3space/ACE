@@ -1,0 +1,96 @@
+fit={}; late=[]; size_src={}; AX={}; TEACH=set();
+axes_on=lambda n: rule(n,'size_axes')=='own_directions'
+S_p=float(np.median([abs(np.linalg.det(aff[n][0]))**(1/3) for n in ref if n in aff]))      # this person's overall size at level 1 (median of the level 1 sizes of all parts): the limits of a size are measured against it, not against the raw reference
+clipof=lambda n:((float(rule(n,'size_limit_lo'))*S_p,float(rule(n,'size_limit_hi'))*S_p) if axes_on(n) else (0.85,1.15))
+for n in ref:
+    V0=ref[n][0]; i=pid.get(n); q=parts.get(i); sh_=share[n]; md=rule(n,'size'); own_=q is not None and q.get('st')=='merged' and q['how']=='own points' and LV[n]!='none' and n not in cont_fix
+    if n in cont_fix:                                                 # a container: place, size and direction from its content as one move
+        size_src[n]='group'
+        if sh_>0:
+            Y=placed[n][0]; ft=rk.size_fit(V0,Y,md,clip=clipof(n)); Vr=rk.size_apply(ft,V0); FV[n]=Vr if sh_>=1 else (1-sh_)*Y+sh_*Vr
+            if len(Mk[n]): Mr=rk.size_apply(ft,Mk[n]); FM[n]=Mr if sh_>=1 else (1-sh_)*FM[n]+sh_*Mr
+        fit[n]=None; continue
+    if not own_: late.append(n); continue                             # NONE: the size comes from the measured parts it belongs with, below
+    size_src[n]='own'
+    if q['kind_cut']!='whole':                                        # cut or partial: the scanned stretch is fitted; past it the reference goes on (all families, bend yes too)
+        k=((bent[n][0]>q['box'][0])&(bent[n][0]<q['box'][1])).all(1)
+        if k.sum()>=30: fit[n]=(rk.size_fit(V0[k],FV[n][k],md,clip=clipof(n)),k)
+    elif sh_>0: fit[n]=(rk.size_fit(V0,FV[n],md,clip=clipof(n)),np.ones(len(V0),bool))   # SHAPE RULE: a bone scanned whole is one move, one turn, one size on all its points
+    if fit.get(n) and LV.get(n) in ('some','enough') and n in LVI and axes_on(n):      # SIZE DIRECTION BY DIRECTION (rules.tsv size_axes): each axis with points on both sides keeps the part's own size; the others take the chain's, in the proportion of the measured axes
+        npts=LVI[n][0]; k_=fit[n][1]; ft_=fit[n][0]; q_=parts[pid[n]]; Bp=q_['B'][LVI[n][2]]; V0_=ref[n][0]
+        sd_=rk.sides_in_frame(Bp,FV[n][k_],ft_); cov_=rk.axes_covered(sd_,npts,LP['sides_min']); r_,nu_,de_=rk.axis_ratios(V0_[k_],FV[n][k_],ft_)
+        if LV[n]=='some' and npts>=LP['points_enough']: LV[n]='enough'                 # enough points: it keeps its own place, direction and shape; SOME is only for a part with too few points
+        AX[n]=dict(r=r_,nd=(nu_,de_),cov=cov_,sides=sd_,npts=npts)
+        sc0_,how0_,fl0_=rk.axis_sizes(r_,cov_,md,clipof(n),1.0,(nu_,de_))
+        if all(h_ in ('own','fixed') for h_ in how0_) and cov_.sum()>=LP['sides_enough'] and LV[n]=='enough': TEACH.add(n)       # every direction it needs was seen from both sides: its size teaches its chain
+    elif fit.get(n) and rk.size_clipped(fit[n][0]['sc'],clipof(n)) and LV.get(n)=='enough': LV[n]='some'      # axes rule off for this part: a size that ends at the clip was not measurable: SOME
+    elif fit.get(n) and LV.get(n)=='enough': TEACH.add(n)
+# SIZE FROM WHAT IS MEASURED (rules.tsv size_chain, for every part): a part with SOME or NONE points has no size of its own. It takes the size of the nearest measured parts it belongs with: the same chain (touching parts of its family),
+# else the nearest of its family, else of its system, else the region (its level 1 size); always in the reference own proportion (the family's size mode stays: keep_thick, keep_diam, long_wide). A measured part takes the smooth
+# size of its chain only where it stays within scanned_tol of what its own size gave to its points, else the real difference stays.
+SRC={n:rk.scalar_size(f_[0]['sc']) for n,f_ in fit.items() if f_ is not None and n in TEACH}; wshare={n:float(fit[n][1].mean()) for n in SRC}
+cen_b={n:bent[n][0].mean(0) for n in ref}; byfam={}
+for n in ref: byfam.setdefault(famof[n],[]).append(n)
+chain_s={}
+for fam_,ms in byfam.items():
+    if not any(m in SRC for m in ms) or not any(rule(m,'size_chain')=='smooth' for m in ms): continue
+    scn={m:np.array([SRC.get(m,np.nan)]) for m in ms}; nbrs={m:{k_ for k_ in touch.get(m,()) if k_ in scn} for m in ms}; w_={m:wshare.get(m,0.0) for m in ms}
+    sm_=rk.chain_scales(scn,nbrs,w_,CP['size_chain_reach'],far=CP['size_chain_far'])
+    for m in ms:
+        if rule(m,'size_chain')=='smooth' and np.isfinite(sm_[m][0]): chain_s[m]=float(sm_[m][0])
+sysof={n:PS[n][0] for n in ref}; srcl=sorted(SRC)
+def pick_size(n):
+    """(size, where it came from) for a part with SOME or NONE points"""
+    if n in chain_s and n not in TEACH: return chain_s[n],'chain'
+    same=[m for m in srcl if famof[m]==famof[n]]; v=rk.nearest_size(cen_b[n],np.array([cen_b[m] for m in same]),[SRC[m] for m in same]) if same else None
+    if v is not None: return v,'family'
+    same=[m for m in srcl if sysof[m]==sysof[n]]; v=rk.nearest_size(cen_b[n],np.array([cen_b[m] for m in same]),[SRC[m] for m in same]) if same else None
+    if v is not None: return v,'system'
+    return float(abs(np.linalg.det(aff[n][0]))**(1/3)),'region'
+chain_sc={}; took=kept=0
+for n,f_ in fit.items():
+    if f_ is None or n in TEACH: continue                             # SOME, or a direction not seen from both sides: the size from what is measured
+    v,src_=pick_size(n); size_src[n]=src_; took+=1
+    if n in AX:
+        a_=AX[n]; sc_n,how_n,fl_n=rk.axis_sizes(a_['r'],a_['cov'],rule(n,'size'),clipof(n),v,a_['nd']); chain_sc[n]=sc_n; a_.update(how=how_n,flag=fl_n)
+    else: chain_sc[n]=rk.mode_scales(rule(n,'size'),v)
+for n in SRC:                                                         # measured: the smooth size of the chain only where it stays within scanned_tol of its points
+    if n not in chain_s or not hc[n]: continue
+    ft=fit[n][0]; own=np.asarray(ft['sc'],float); q=parts[pid[n]]; d_own=oneway([(rk.size_apply(ft,ref[n][0]),placed[n][1])],q['B']); got=None
+    for al in (1.,.5):
+        sc_t=rk.rescale(own,(SRC[n]+al*(chain_s[n]-SRC[n]))/SRC[n])
+        if np.abs(sc_t-own).max()<1e-4: break
+        if oneway([(rk.size_apply(ft,ref[n][0],sc_t),placed[n][1])],q['B'])<=d_own+SM: got=sc_t; break
+    if got is not None: chain_sc[n]=got; took+=1
+    else: kept+=1
+for n in late:                                                        # NONE: the reference part placed by its neighbors (the bend), in the size of what is measured around it
+    V0=ref[n][0]; Y=bent[n][0]; md=rule(n,'size'); sh_=share[n]; ft=rk.size_fit(V0,Y,md,clip=clipof(n)); v,size_src[n]=pick_size(n); scn=rk.mode_scales(md,v)
+    if sh_>0:
+        Vr=rk.size_apply(ft,V0,scn); FV[n]=Vr if sh_>=1 else (1-sh_)*Y+sh_*Vr
+        if len(Mk[n]): Mr=rk.size_apply(ft,Mk[n],scn); FM[n]=Mr if sh_>=1 else (1-sh_)*BM[n]+sh_*Mr
+    else:                                                             # it follows its neighbors (bend yes): its bent shape takes the measured proportion about its middle
+        r_=float(np.clip(v/rk.scalar_size(ft['sc']),.85,1.15)); c_=Y.mean(0); FV[n]=c_+(Y-c_)*r_
+        if len(Mk[n]): FM[n]=c_+(BM[n]-c_)*r_
+say('size from what is measured: %d parts took a size from the chain / family / system / region (%s), %d measured parts kept their own (the real difference stays)'%(took+len(late),', '.join('%d %s'%(sum(v==k for v in size_src.values()),k) for k in ('chain','family','system','region')),kept))
+nfix=0
+for n,f_ in fit.items():
+    if f_ is None: continue
+    ft,k=f_; q=parts[pid[n]]; V0=ref[n][0]; md=rule(n,'size'); q['size']=('measured' if n in TEACH or n not in AX else 'measured in the directions seen from both sides, the others from the chain: '+','.join(AX[n].get('how',['own']*3))) if LV.get(n,'enough')=='enough' else 'some points: place and direction only, size from the chain'
+    pr=mirror.get(n); j=pid.get(pr) if pr else None
+    pwhole=j is not None and j!=pid[n] and parts[j]['kind_cut']=='whole' and parts[j].get('st')=='merged' and set(parts[j]['refs'])=={pr}
+    sc_,asm=rk.mirror_scales(rule(n,'mirror'),ft['sc'],rk.size_fit(ref[pr][0],FV[pr],md,clip=clipof(pr))['sc'] if pwhole else None,q['kind_cut']=='whole',pwhole)      # MIRROR: the other side is only a start, scanned points win
+    if asm: q['size']='assumed from the other side beyond the cut'
+    scu=sc_ if asm else chain_sc.get(n); E=rk.size_apply(ft,V0,scu); wb=box_w(bent[n][0],q['box']); sh_E=np.zeros(3)
+    if n in AX and 'how' in AX[n] and not asm: sh_E=rk.anchor_shift(FV[n],E,ft,AX[n]['how'],AX[n]['sides'],AX[n]['npts'],LP['sides_min']); E=E+sh_E        # the scanned end of a direction not measured stays where the scan put it
+    if LV.get(n)=='some':                                            # SOME: place and direction from the points, size from the chain, shape of the reference
+        FV[n]=E
+        if len(Mk[n]): FM[n]=rk.size_apply(ft,Mk[n],scu)+sh_E
+        nfix+=1; continue
+    if q['kind_cut']!='whole': FV[n]=cn.past_cut(FV[n],E,wb)         # past a cut the reference goes on to its attachment, smooth, no step
+    if share[n]>0:                                                  # a hard part: at most shape_tol_scanned of smooth change inside the scanned stretch, shape_tol_cut far past a cut: enforced
+        tcn=rk.bend_share(rule(n,'bend'),float(rule(n,'shape_tol_cut')))[1]; tin=rk.bend_share(rule(n,'bend'),float(rule(n,'shape_tol_scanned')))[1]; FV[n]=cn.shape_enforce(FV[n],E,placed[n][1],cn.tol_along(wb[:,0],tcn,tin))
+    if len(Mk[n]):
+        EM=rk.size_apply(ft,Mk[n],scu)+sh_E; wm=box_w(BM[n],q['box'])
+        if q['kind_cut']!='whole': FM[n]=cn.past_cut(FM[n],EM,wm)
+        if share[n]>0: FM[n]=cn.clip_change(FM[n],EM,cn.tol_along(wm[:,0],tcn,tin))
+    nfix+=1

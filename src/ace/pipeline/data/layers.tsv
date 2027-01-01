@@ -1,0 +1,2 @@
+# covering layers: name<TAB>regex on the lower-case part name (fascia, aponeurosis, skin). What they cover: parts of category in data/layers-cover.tsv. No part list in code.
+layer	fascia|aponeurosis|^skin$|^skin_

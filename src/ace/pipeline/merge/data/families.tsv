@@ -1,0 +1,58 @@
+# category of the reference part (its own field)	regex on the lowercase name, first match wins inside a category	system	family. Data, not code.
+skeleton	^patella	skeleton	flat bone
+skeleton	(corniculate|arytenoid|cricoid|thyroid|alar|nasal_septal)_?.*cartilage|cartilage.*(nasal|alar)	joints	cartilage and meniscus
+skeleton	(canine|incisor|molar|premolar|tooth)	skeleton	tooth
+skeleton	(frontal_bone|parietal_bone|occipital_bone|temporal_bone|sphenoid_bone|ethmoid|maxilla|mandible|zygomatic|nasal_bone|lacrimal|palatine|vomer|nasal_concha|sinus_of|cells_of)	skeleton	skull vault and face
+skeleton	^(vertebra_|atlas|axis_|sacrum|coccyx)	skeleton	vertebra
+skeleton	(rib(_[lr])?$|sternum|xiphoid|costal_cartilage)	skeleton	rib and sternum
+skeleton	(phalanx|metacarpal|metatarsal|capitate|hamate|lunate|pisiform|scaphoid|trapezium|trapezoid|triquetrum|calcaneus|talus|cuboid|cuneiform|navicular|sesamoid|patella|incus|malleus|stapes)	skeleton	small bone of hand and foot
+skeleton	^(femur|tibia|fibula|humerus|radius|ulna|clavicle)(_[lr])?$	skeleton	long bone
+skeleton	.*	skeleton	flat bone
+joints	triradiate	skeleton	flat bone
+joints	(ligament|meniscotibial)	joints	ligament and capsule
+joints	(nucleus_pulposus|symphysis)	joints	disc
+joints	bursa	joints	bursa
+joints	(disc|labrum)	joints	disc
+joints	(meniscus|cartilage)	joints	cartilage and meniscus
+joints	.*	joints	ligament and capsule
+muscles	sheath	muscles	tendon
+muscles	(transverse_metatarsal_ligament|transverse_metacarpal_ligament|ligament)	joints	ligament and capsule
+muscles	(trochlea_of|iliopectineal_arch|linea_alba|inguinal)	muscles	fascia and retinaculum
+muscles	(taenia)	muscles	belly
+muscles	bursa	joints	bursa
+muscles	(fascia|retinaculum|septum|aponeurosis|sheath)	muscles	fascia and retinaculum
+muscles	(tendon|tendinous)	muscles	tendon
+muscles	(trapezius|latissimus|pectoralis_major|pectoralis_minor|serratus|(external|internal)_abdominal_oblique|rectus_abdominis|transversus_abdominis|transversus_thoracis|gluteus_maximus|diaphragm|rhomboid|platysma|quadratus_lumborum|deltoid|levator_ani|temporalis|masseter)	muscles	broad flat muscle
+muscles	.*	muscles	belly
+viscera	^epiglottis	joints	cartilage and meniscus
+viscera	^pleura	organs	fascia and retinaculum
+viscera	^(trachea|oesophagus)	organs	tube
+viscera	renal_pelvis	organs	hollow
+viscera	(omentum|mesocolon|meso-appendix|mesentery)	organs	fascia and retinaculum
+viscera	(taenia)	muscles	belly
+viscera	(auditory_tube|eustachian)	organs	tube
+viscera	(duct|bronch|ureter|urethra|tube|canal|taenia)	organs	tube
+viscera	(lobe_of_lung|^lung)	organs	paired air organ
+viscera	(stomach|duodenum|jejunum|ileum|colon|oesophagus|bladder|pharynx|trachea|rectum|appendix|intestine|uterus|vagina|omentum|mucosa)	organs	hollow
+viscera	(gland|pancrea|hypophysis|thymus|parathyroid)	organs	gland
+viscera	.*	organs	solid
+cardiovascular	(vein|venous|sinus)	vessels	vein
+cardiovascular	(artery|aorta|arteri|trunk|arch|anastomosis|branch)	vessels	artery
+cardiovascular	(ventricle|atrium|heart|valve|leaflet|papillary|cardiac|pericardi)	vessels	heart
+cardiovascular	(artery|aorta|arteri)	vessels	artery
+cardiovascular	.*	vessels	vein
+nervous	(tentor|falx|dura)	nerves	fascia and retinaculum
+nervous	(lacrimal_gland)	organs	gland
+nervous	(lacrimal_canaliculus|ampulla_of_lacrimal|lacrimal_sac|nasolacrimal|auditory_tube)	organs	tube
+nervous	(vestibulospinal_tract|cauda_equina)	nerves	cord
+nervous	(chorda_tympani|(vestibulocochlear|cochlear|vestibular|optic)_nerve)	nerves	nerve
+nervous	(cochlear_nucleus|vestibular_nuclei|optic_chiasm|optic_tract|white_matter_of_telencephalon)	nerves	brain part
+nervous	(sclera|zonular|tympanic_membrane)	nerves	eye and ear
+nervous	(eyeball|chamber|cochlea|vestibul|semicircular|lens|retina|cornea|ampulla|canaliculus|lacrimal|optic|iris|vitreous)	nerves	eye and ear
+nervous	(nerve|plexus|ganglion|branch|trunk|division|ramus|rami|cutaneous|root_of)	nerves	nerve
+nervous	(spinal_cord|horn_of|funiculus|spinal_dura|central_canal|white_matter|fasciculus_proprius|corticospinal)	nerves	cord
+nervous	.*	nerves	brain part
+lymphoid	thymus	organs	gland
+lymphoid	spleen	lymph	spleen
+lymphoid	.*	lymph	node
+skin	.*	skin	skin

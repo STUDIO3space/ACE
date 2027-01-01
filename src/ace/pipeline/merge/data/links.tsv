@@ -1,0 +1,89 @@
+# traced name (side left out)	reference parts (regex, full match, {S} = l or r)	category of the reference parts (* = any)	exclude (regex, . = none)	reason (needed when the pattern is '-': flagged, no reference part). Data, not code. Replaces what the database says.
+brain	.*(gyrus|gyri|sulcus|sulci|cuneus|_pole_|insula|cerebell|cerebrum|pons|medulla_oblongata|midbrain).*	nervous	arter|vein|branch|tract|nerve|tentor|falx|cistern|ligament
+spinal_cord	(anterior_horn|posterior_horn|white_matter)_of_spinal_cord	*	.
+heart	(ventricle_[lr]|.*atrium.*)	*	.
+biceps_femoris_long_head	long_head_of_biceps_femoris_{S}	*	.
+biceps_femoris_short_head	short_head_of_biceps_femoris_{S}	*	.
+deltoid	(scapular_spinal|clavicular|acromial)_part_of_deltoid_muscle_{S}	*	.
+erector_spinae	(iliocostalis_(thoracis|lumborum)|longissimus_thoracis|spinalis_thoracis)_muscle_{S}	*	.
+gemelli_and_quadratus_femoris	(superior_gemellus|inferior_gemellus|quadratus_femoris)_muscle_{S}	*	.
+iliacus	iliacus_muscle_{S}	*	.
+psoas_major	psoas_major_{S}	*	.
+rhomboid	rhomboid_(minor|major)_muscle_{S}	*	.
+semispinalis_cervicis_and_multifidus	(semispinalis_colli|multifidus_colli)_muscle_{S}	*	.
+thoracolumbar_multifidus	multifidus_(lumborum|thoracis)_muscle_{S}	*	.
+trapezius	(transverse|descending|ascending)_part_of_trapezius_muscle_{S}	*	.
+autochthon	-	*	.	a coarse group: its parts are outlined finer (erector spinae)
+colon	(ascending|transverse|descending|sigmoid)_colon	viscera	.
+vertebrae	vertebra_[ctl][0-9]+	skeleton	.
+intervertebral_discs	intervertebral_disc_.*	joints	.
+ilium	-	*	.	covered by the hip bone outline (hip_left, hip_right)
+semispinalis_capitis	-	*	.	the reference body has no such part
+tss_label_3	-	*	.	the spine tool drew it without naming a level: which bone or disc it is, is not known, never guessed
+tss_label_4	-	*	.	the spine tool drew it without naming a level: which bone or disc it is, is not known, never guessed
+tss_label_5	-	*	.	the spine tool drew it without naming a level: which bone or disc it is, is not known, never guessed
+tss_label_6	-	*	.	the spine tool drew it without naming a level: which bone or disc it is, is not known, never guessed
+tss_label_7	-	*	.	the spine tool drew it without naming a level: which bone or disc it is, is not known, never guessed
+tss_label_8	-	*	.	the spine tool drew it without naming a level: which bone or disc it is, is not known, never guessed
+tss_label_9	-	*	.	the spine tool drew it without naming a level: which bone or disc it is, is not known, never guessed
+tss_label_10	-	*	.	the spine tool drew it without naming a level: which bone or disc it is, is not known, never guessed
+spinal_canal	-	*	.	a space, no part of its own
+disc_t1_t2	intervertebral_disc_t1-t2	joints	.
+disc_c2_c3	intervertebral_disc_c2-c3	joints	.
+disc_c3_c4	intervertebral_disc_c3-c4	joints	.
+disc_c4_c5	intervertebral_disc_c4-c5	joints	.
+disc_c5_c6	intervertebral_disc_c5-c6	joints	.
+disc_c6_c7	intervertebral_disc_c6-c7	joints	.
+vertebrae_c1	atlas_\(c1\)	skeleton	.
+vertebrae_c2	axis_\(c2\)	skeleton	.
+vertebrae_c3	vertebra_c3	skeleton	.
+vertebrae_c4	vertebra_c4	skeleton	.
+vertebrae_c5	vertebra_c5	skeleton	.
+vertebrae_c6	vertebra_c6	skeleton	.
+vertebrae_c7	vertebra_c7	skeleton	.
+vertebrae_t1	vertebra_t1	skeleton	.
+vertebrae_t2	vertebra_t2	skeleton	.
+vertebrae_t3	vertebra_t3	skeleton	.
+vertebrae_t4	vertebra_t4	skeleton	.
+vertebrae_t5	vertebra_t5	skeleton	.
+vertebrae_t6	vertebra_t6	skeleton	.
+vertebrae_t7	vertebra_t7	skeleton	.
+vertebrae_t8	vertebra_t8	skeleton	.
+vertebrae_t9	vertebra_t9	skeleton	.
+vertebrae_t10	vertebra_t10	skeleton	.
+vertebrae_t11	vertebra_t11	skeleton	.
+vertebrae_t12	vertebra_t12	skeleton	.
+vertebrae_l1	vertebra_l1	skeleton	.
+vertebrae_l2	vertebra_l2	skeleton	.
+vertebrae_l3	vertebra_l3	skeleton	.
+vertebrae_l4	vertebra_l4	skeleton	.
+vertebrae_l5	vertebra_l5	skeleton	.
+disc_t2_t3	intervertebral_disc_t2-t3	joints	.
+disc_l1_l2	intervertebral_disc_l1-l2	joints	.
+disc_t12_l1	intervertebral_disc_t12-l1	joints	.
+disc_t11_t12	intervertebral_disc_t11-t12	joints	.
+disc_l3_l4	intervertebral_disc_l3-l4	joints	.
+disc_l4_l5	intervertebral_disc_l4-l5	joints	.
+disc_t9_t10	intervertebral_disc_t9-t10	joints	.
+disc_t5_t6	intervertebral_disc_t5-t6	joints	.
+disc_t8_t9	intervertebral_disc_t8-t9	joints	.
+disc_t10_t11	intervertebral_disc_t10-t11	joints	.
+disc_l5_s	intervertebral_disc_l5-s1	joints	.
+disc_l2_l3	intervertebral_disc_l2-l3	joints	.
+disc_c7_t1	intervertebral_disc_c7-t1	joints	.
+disc_t6_t7	intervertebral_disc_t6-t7	joints	.
+disc_t7_t8	intervertebral_disc_t7-t8	joints	.
+disc_t3_t4	intervertebral_disc_t3-t4	joints	.
+disc_t4_t5	intervertebral_disc_t4-t5	joints	.
+esophagus	oesophagus	*	.
+aorta	(ascending_aorta|thoracic_aorta|abdominal_aorta)	cardiovascular	.
+inferior_vena_cava	inferior_vena_cava_\((thoracic|abdominal)_part\)	cardiovascular	.
+iliac_artery	(common|external)_iliac_artery_{S}	cardiovascular	.
+iliac_vena	(common|external)_iliac_vein_{S}	cardiovascular	.
+portal_vein_and_splenic_vein	(hepatic_portal_vein|splenic_vein)	cardiovascular	.
+adrenal_gland	suprarenal_gland_{S}	*	.
+hip	hip_bone_{S}	*	.
+clavicula	clavicle_{S}	*	.
+lung	.*lobe_of_{SIDE}_lung	viscera	.
+small_bowel	(jejunum|ileum)	viscera	.
+iliopsoas	(iliacus_muscle|psoas_major)_{S}	*	.

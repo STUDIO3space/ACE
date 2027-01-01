@@ -1,0 +1,23 @@
+{
+  "id": "my-published-table",
+  "title": "Name of the paper or database",
+  "kind": "table",
+  "license": "the licence of the data, copied from its page",
+  "citation": "authors, title, journal, year, DOI",
+  "landing": "address of the page",
+  "notes": ["Copy this file to ~/.ace/sources/my-table.json (without .example) and fill it in."],
+  "files": [
+    {
+      "url": "address of a CSV or TSV (or a ZIP with `member`)",
+      "save_as": "table.csv",
+      "sha256": null,
+      "table": {
+        "format": "csv",
+        "people_columns": {"sex": "sex column name", "age": "age column name", "height": "height column name"},
+        "measures": [
+          {"name": "cord_area_C2_C3", "column": "column with the number", "where": {"column": "value that picks the right rows"}, "unit": "mm2"}
+        ]
+      }
+    }
+  ]
+}

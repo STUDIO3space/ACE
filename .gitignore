@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+ace-work/
+*.egg-info/
+out/
+work/
+.venv*/
+app/tests/proof/
+materials/
+state/
+GUARD-REFUSED.log
