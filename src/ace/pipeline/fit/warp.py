@@ -8,13 +8,16 @@ from scipy.sparse.linalg import cg
 from scipy.spatial import cKDTree
 
 class Field:
-    def __init__(s, lo, hi, h=8.0, smooth=0.5):
+    def __init__(s, lo, hi, h=8.0, smooth=0.5, reach=None):
         s.h = h; s.lo = lo - 3 * h; s.n = np.ceil((hi + 3 * h - s.lo) / h).astype(int) + 1; nx, ny, nz = s.n
         d1 = lambda n: sparse.diags([-np.ones(n - 1), np.ones(n - 1)], [0, 1], (n - 1, n)); d2 = lambda n: sparse.diags([np.ones(n - 2), -2 * np.ones(n - 2), np.ones(n - 2)], [0, 1, 2], (n - 2, n))
         I = sparse.identity; k = lambda a, b, c: sparse.kron(sparse.kron(a, b, 'csr'), c, 'csr')
         ops = [k(d2(nx), I(ny), I(nz)), k(I(nx), d2(ny), I(nz)), k(I(nx), I(ny), d2(nz)),
                np.sqrt(2) * k(d1(nx), d1(ny), I(nz)), np.sqrt(2) * k(d1(nx), I(ny), d1(nz)), np.sqrt(2) * k(I(nx), d1(ny), d1(nz))]
-        s.K = (smooth * sum((o.T @ o) for o in ops)).tocsr(); s.U = np.zeros((nx * ny * nz, 3)); s.ml = None; s.pull = 0.0
+        K = sum((o.T @ o) for o in ops)
+        if reach:      # the pull dies out about `reach` away from where it was measured
+            q = (h / reach) ** 2; L = sum(o.T @ o for o in (k(d1(nx), I(ny), I(nz)), k(I(nx), d1(ny), I(nz)), k(I(nx), I(ny), d1(nz)))); K = K + 2 * q * L + q * q * I(nx * ny * nz)
+        s.K = (smooth * K).tocsr(); s.U = np.zeros((nx * ny * nz, 3)); s.ml = None; s.pull = 0.0
 
     def weights(s, X):
         g = (X - s.lo) / s.h; i = np.clip(np.floor(g).astype(int), 0, s.n - 2); f = g - i; nx, ny, nz = s.n

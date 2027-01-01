@@ -9,6 +9,8 @@ H = 12.0         # grid spacing of the field (mm)
 SMOOTH = 0.3
 SOFT_W = 1.0     # pull of a measured soft part's scan points against a bone point (1.0)
 ROUNDS = 6
+REACH = 60.0     # mm: how far a measured part pulls what lies around it
+NEAR_BONE = 12.0 # mm: below this distance a bone alone decides
 TANGENT = 0.2    # share of the sideways pull kept: a surface is drawn along its normal to the points, not dragged along itself
 
 def extent(V):
@@ -72,12 +74,24 @@ def carry(B, bones, say=print):
     say('soft parts carried %d' % (len(B.ref) - len(bones)))
     return D, move
 
+def with_the_bones(f, ref, bones, say=print):
+    """what lies around a bone goes with that bone, as one piece with it (its own turn, shift and size); between bones it is shared by how near each one is. On the grid of the field"""
+    nx, ny, nz = f.n; g = f.lo + f.h * np.stack(np.meshgrid(np.arange(nx), np.arange(ny), np.arange(nz), indexing='ij'), -1).reshape(-1, 3)
+    body = np.vstack([V[::max(1, len(V) // 3000)] for V, F in ref.values()]); k = np.where(cKDTree(body).query(g, distance_upper_bound=3 * f.h, workers=-1)[0] < np.inf)[0]
+    Z = g[k]; top = np.zeros((len(k), 3)); all_w = np.zeros(len(k))
+    for n in bones:
+        V = ref[n][0]; a, b, G = geom.similarity(V, bones[n], np.ones(len(V)), 0.5, 2.0); d = cKDTree(V[geom.sample(V, 4.0, 10 ** 9)]).query(Z, workers=-1)[0]
+        w = extent(V).max() / (d + NEAR_BONE) ** 4; top += w[:, None] * (b + (Z - a) @ G.T - Z); all_w += w
+    U = np.zeros((len(g), 3)); U[k] = top / all_w[:, None]; rest = np.ones(len(g), bool); rest[k] = False
+    if rest.any(): U[rest] = U[k][cKDTree(Z).query(g[rest], workers=-1)[1]]
+    return lambda X: X + f.weights(X) @ U
+
 def motion(B, bones, outlines, say=print):
     t = time.time(); ref = B.ref
     allV = np.vstack([V for V, F in ref.values()]); lo, hi = allV.min(0), allV.max(0)
     X = np.vstack([ref[n][0] for n in bones]); Y = np.vstack([bones[n] for n in bones]); i = geom.sample(X, 3.0, 10 ** 9); X, Y = X[i], Y[i]
-    a, b, G = geom.similarity(X, Y, np.ones(len(X)), 0.5, 2.0); base = lambda Z: b + (Z - a) @ G.T      # the field holds what is left after one move of the whole body
-    f = warp.Field(lo, hi, H, SMOOTH); U = Y - base(X); w = np.ones(len(X))
+    f = warp.Field(lo, hi, H, SMOOTH, REACH); base = with_the_bones(f, ref, bones, say)      # the field holds only what the scan shows beyond that, and ends REACH away from it: what no scan shows keeps its natural shape on its bone
+    U = Y - base(X); w = np.ones(len(X))
     its = f.fit(X, U, w); say('field: grid %s, %d bone points, solved %s, %.0f s' % (f.n.tolist(), len(X), its, time.time() - t))
     move = lambda Z: base(Z) + (f.at(Z) - Z)
     # measured soft parts: scan points pull the field where they are

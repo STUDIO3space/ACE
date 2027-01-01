@@ -38,6 +38,7 @@ SIZES = ['trunk_len', 'spine_len', 'shoulder_w', 'hip_w', 'chest_w', 'chest_d', 
 MIN_SIZES = 4            # fewer shared rough sizes than this: the person cannot be matched
 # how much one unit of each thing counts (sigma = the spread that is "one step apart"; sizes use the spread inside the database)
 W_SIZE, W_AGE, W_HEIGHT, W_WEIGHT = 1.0, 0.5, 1.0, 0.5
+REACH_MM = 60.0          # how far a measured landmark bends what lies around it
 SIG_AGE, SIG_HEIGHT_MM, SIG_WEIGHT_KG = 15.0, 70.0, 12.0
 
 
@@ -262,10 +263,10 @@ def write_match(path, q, res, db):
 # ----------------------------------------------------------------------------- from the closest body to a starting reference
 def adapt(ref_in, ref_out, body, smooth=None, exclude_names=()):
     """Move the reference body (pkl of dicts name, V, F, ...) so that its landmark parts sit where the closest body has them: a rigid fit of the
-    body's landmark centres onto the reference's, then ONE smooth field (thin plate, affine part kept, smoothing) over all space. Parts keep their
+    body's landmark centres onto the reference's, then one overall size plus one smooth bend that ends REACH_MM or so away from what was measured. Parts keep their
     shape; what the body did not measure moves with the field. Names, ids, faces and links are not touched. Returns a dict about what was used."""
     from scipy.interpolate import RBFInterpolator
-    if smooth is None: smooth = float(os.environ.get('ACE_CLOSEST_SMOOTH') or 50.0)       # 50: a smooth field; 1e9: proportions only (one affine move, no local bend)
+    if smooth is None: smooth = float(os.environ.get('ACE_CLOSEST_SMOOTH') or 0.5)       # 0.5: landmarks met within about 3 mm; 1e9: one overall size only
     d = pickle.load(open(ref_in, 'rb'))
     refc = {}
     for x in d:
@@ -282,14 +283,17 @@ def adapt(ref_in, ref_out, body, smooth=None, exclude_names=()):
     # drop landmarks that sit far from the rigid fit (left/right naming, pose) and fit again
     keep = resid <= max(np.median(resid) * 3.0, 15.0)
     if keep.sum() < 8: return dict(used=int(keep.sum()), changed=False, note='too few landmarks agree with the rigid fit')
-    fld = RBFInterpolator(B[keep], T[keep] - B[keep], kernel='thin_plate_spline', smoothing=smooth, degree=1)
+    # what was measured bends the body only around itself (REACH_MM); everywhere else a part keeps its natural shape and takes one overall size:
+    # a side nobody measured is never stretched by what was measured far away from it
+    B, T = B[keep], T[keep]; q, Q, u = kabsch(B, T, True); whole = lambda X: q * (X @ Q.T) + u
+    near = RBFInterpolator(B, T - whole(B), kernel='gaussian', epsilon=1.0 / REACH_MM, smoothing=smooth, degree=-1)
     n = 0
     for x in d:
         if x.get('V') is None or not len(x['V']): continue
         V = np.asarray(x['V'], float); step = 200000
-        x['V'] = np.vstack([V[i:i + step] + fld(V[i:i + step]) for i in range(0, len(V), step)]).astype(x['V'].dtype); n += 1
+        x['V'] = np.vstack([whole(V[i:i + step]) + near(V[i:i + step]) for i in range(0, len(V), step)]).astype(x['V'].dtype); n += 1
     pickle.dump(d, open(ref_out, 'wb'), protocol=4)
-    return dict(used=int(keep.sum()), of=len(ks), changed=True, parts_moved=n, rigid_resid_mm=float(np.median(resid)), note='')
+    return dict(used=len(B), of=len(ks), size=float(q), changed=True, parts_moved=n, rigid_resid_mm=float(np.median(resid)), note='')
 
 
 # ----------------------------------------------------------------------------- the plug for `ace start`
