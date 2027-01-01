@@ -2,7 +2,7 @@
 
 ACE puts a medical image where it belongs inside a 3D body. This is a proof of concept: it may have errors. It is for education and research only, gives no medical advice and is not a medical device.
 
-**Source available, not "open source".** Free for personal use, noncommercial research and noncommercial education. Commercial use and clinical use need Jamie Moshe Straz's written permission first. Read the [LICENSE](LICENSE). Changes and fixes are welcome (section 7 of the license).
+**Source available, not "open source".** Free for private persons, universities, nonprofits and small businesses, for personal use, noncommercial research and noncommercial education. Everyone else, commercial use and clinical use need Jamie Moshe Straz's written permission first. Read the [LICENSE](LICENSE). Changes and fixes are welcome (section 7 of the license).
 
 **Patent pending.** ACE, Anatomical Comparison Environment, by Jamie Moshe Straz, AIA, [Studio 3](https://studio3.space).
 
@@ -198,4 +198,4 @@ The anatomical body reference is built from BodyParts3D, © The Database Center 
 
 ## License
 
-[ACE LICENSE, version 1](LICENSE): source available. Free for personal use, noncommercial research and noncommercial education, with credit. Commercial use and clinical use need written permission. Patent pending. The materials ACE fetches keep their own licenses ([MATERIALS.md](MATERIALS.md), [THIRD-PARTY.md](THIRD-PARTY.md)).
+[ACE LICENSE, version 2](LICENSE): source available. Free for private persons, universities, nonprofits and small businesses, for personal use, noncommercial research and noncommercial education, with credit. Everyone else, commercial use and clinical use need written permission. Patent pending. The materials ACE fetches keep their own licenses ([MATERIALS.md](MATERIALS.md), [THIRD-PARTY.md](THIRD-PARTY.md)).

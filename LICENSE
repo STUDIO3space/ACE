@@ -1,13 +1,15 @@
-ACE LICENSE, version 1 (December 29, 2026)
+ACE LICENSE, version 2 (January 1, 2027)
 
 Copyright 2026 Jamie Moshe Straz, AIA, Jamie Straz Architecture, LLC, d/b/a Studio 3 (the "Licensor").
 Patent pending.
 
 1. What it covers. The code, design and documents of ACE that the Licensor made. Body models, example scans, tracing tools, fonts and icons made by others keep the license their makers gave them.
 
-2. Free use. You may use, copy and change ACE free of charge for personal use (a private person looking at their own scans, not for pay), noncommercial research, and noncommercial education.
+2. Free use. You may use, copy and change ACE free of charge for personal use (a private person looking at their own scans, not for pay), noncommercial research, and noncommercial education, if you are one of these: (a) a private person acting for yourself; (b) a university or other school of higher education; (c) a nonprofit organization; or (d) a small business, with 500 or fewer employees counting its affiliates. Each of these means one that counts as a small entity under the United States patent rules, 37 CFR 1.27(a).
 
-3. Sharing. You may share ACE, your changed versions and what you made with them, for the uses in section 2 only and free of charge, with this license, the credit in section 4, and a clear note of what you changed.
+2a. Everyone else asks first. A larger company, a government body, or anyone else section 2 doesn't name needs written permission before any use, research included. This also covers a person using ACE for such an organization. Without that permission they get no license, under copyright or under any patent or patent application.
+
+3. Sharing. You may share ACE, your changed versions and what you made with them, only with those section 2 names, for the uses in section 2 only and free of charge, with this license, the credit in section 4, and a clear note of what you changed.
 
 4. Credit. Keep the author's name and copyright notice in every copy and on screen: "ACE, Anatomical Comparison Environment, by Jamie Moshe Straz, AIA, Studio 3". Publications and presentations name ACE and its author.
 
@@ -29,6 +31,6 @@ Patent pending.
 
 13. Ending. If you break these terms, your rights end.
 
-14. All other rights are reserved. Nothing here gives any right that isn't written out above. ACE is patent pending: a United States provisional patent application covering its system and methods has been filed. This license gives no right under any patent or patent application beyond the free uses it allows.
+14. All other rights are reserved. Nothing here gives any right that isn't written out above. ACE is patent pending: United States provisional patent applications covering its system and methods have been filed. This license gives no right under any patent or patent application beyond the free uses it allows, and only to those section 2 names. This version covers every copy taken from its date on.
 
 The Licensor's rights, and the use of ACE, are under halacha as well as the law.
