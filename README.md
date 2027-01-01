@@ -14,13 +14,14 @@ Most people find it hard to read what is essentially a section view of the body.
 > This is a proof of concept. How you lie, sit or stand changes the picture, and so do many other things. A difference may mean nothing.
 
 <table><tr>
-<td align="center" width="33%"><img src="docs/ace-body-paper.png" width="100%" alt="ACE showing the anatomical body reference, paper theme"><br><sub>ACE, patent pending. © 2026 Jamie Moshe Straz, AIA, Studio 3</sub></td>
-<td align="center" width="33%"><img src="docs/ace-body-dark.png" width="100%" alt="ACE showing the anatomical body reference, dark theme"><br><sub>ACE, patent pending. © 2026 Jamie Moshe Straz, AIA, Studio 3</sub></td>
-<td align="center" width="33%"><img src="docs/ace-part-tapped.png" width="100%" alt="ACE with one muscle tapped: its name and what it does"><br><sub>ACE, patent pending. © 2026 Jamie Moshe Straz, AIA, Studio 3</sub></td>
+<td align="center" width="33%"><img src="docs/ace-image-in-place.jpg" width="100%" alt="An MRI image standing at its place in the 3D body, with the traced spine in red"><br><sub>ACE, patent pending. © 2026 Jamie Moshe Straz, AIA, Studio 3</sub></td>
+<td align="center" width="33%"><img src="docs/ace-layers.jpg" width="100%" alt="The body with muscles, vessels and bones shown together"><br><sub>ACE, patent pending. © 2026 Jamie Moshe Straz, AIA, Studio 3</sub></td>
+<td align="center" width="33%"><img src="docs/ace-part-tapped.jpg" width="100%" alt="One vertebra tapped: its name, its source image with the outline, and what it is"><br><sub>ACE, patent pending. © 2026 Jamie Moshe Straz, AIA, Studio 3</sub></td>
 </tr></table>
 
-*Anatomical body reference built on the computer from BodyParts3D, © The Database Center for Life Science, licensed under CC Attribution 4.0 International. No scan is shown.*
-Left to right: the anatomical body reference (paper), the same (dark), one tapped part. Screenshots of ACE with the public body; the body is built by `Get the materials`, it is not in this repository.
+Left to right: an MRI image at its place in the body, the layers together, one tapped vertebra with the image it was traced from. Screenshots of the page that the pipeline builds.
+
+*The person shown is a volunteer of a public dataset: Hinge et al., Scientific Data 13, 1817 (2026), [doi 10.1038/s41597-026-08157-4](https://doi.org/10.1038/s41597-026-08157-4), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Body: [Z-Anatomy](https://github.com/Z-Anatomy/Models-of-human-anatomy), CC BY-SA 4.0, built on BodyParts3D, © The Database Center for Life Science, CC BY 4.0. Both were changed: traced, fitted together and colored. These three pictures are shared under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 ## Quick start (Windows and Mac)
 
@@ -34,7 +35,7 @@ Your scans never leave your computer. The longer pipeline that traces scans (`ac
 
 ## This repository is code only
 
-No scan, no body model and nothing made from them is stored here, and none is in its history. The public sets ACE uses are **materials**: a list of links to their official places, with license, credit, size and checksum, in [MATERIALS.md](MATERIALS.md) (for people) and [materials.json](materials.json) (for the program). You download them yourself, to your own computer. Where a source asks for an account or an agreement, ACE shows the link and what to do there, and does nothing for you.
+No scan file and no body model is stored here, and none is in its history. The three screenshots above are the only thing here made from them. The public sets ACE uses are **materials**: a list of links to their official places, with license, credit, size and checksum, in [MATERIALS.md](MATERIALS.md) (for people) and [materials.json](materials.json) (for the program). You download them yourself, to your own computer. Where a source asks for an account or an agreement, ACE shows the link and what to do there, and does nothing for you.
 
 ## Start
 
@@ -60,7 +61,7 @@ ace materials get default          # the set that the page's button gets
 
 ## The one start: from the scans to the merged body
 
-One command takes MRI scans in, traces them, keeps the points in one database, fits the reference body to them (level 1), merges the parts and builds the body. The code is in `src/ace/pipeline/`. It writes body files; it does not make a web page.
+One command takes MRI scans in, traces them, keeps the points in one database, fits the reference body to them (level 1), merges the parts and builds the body. The code is in `src/ace/pipeline/`. It writes body files, and the page to look at them when `ACE_PAGE_CODE` is set to the folder `src/ace/page/code`.
 
 **Read this first.** This version has had tests, install and dry runs only on a clean clone, not a full tracing run: see [KNOWN-ISSUES.md](KNOWN-ISSUES.md).
 
